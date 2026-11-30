@@ -17,23 +17,23 @@
 # Fábio Nogueira <deb-user-ba@ubuntu.com>, 2008-2012.
 # Enrico Nicoletto <hiko@duck.com>, 2014-2016,2018,2022.
 # Leônidas Araújo <leorusvellt@hotmail.com>, 2022.
-# Juliano de Souza Camargo <julianosc@pm.me>, 2024.
 # Rafael Fontenelle <rafaelff@gnome.org>, 2012-2026.
+# Juliano de Souza Camargo <julianosc@pm.me>, 2024-2026.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: file-roller\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/file-roller/issues/\n"
-"POT-Creation-Date: 2026-02-15 06:12+0000\n"
-"PO-Revision-Date: 2026-03-08 09:32-0300\n"
-"Last-Translator: Rafael Fontenelle <rafaelff@gnome.org>\n"
-"Language-Team: Brazilian Portuguese <https://br.gnome.org/traducao>\n"
+"POT-Creation-Date: 2026-11-19 08:26+0000\n"
+"PO-Revision-Date: 2026-11-30 11:58-0300\n"
+"Last-Translator: Juliano de Souza Camargo <julianosc@pm.me>\n"
+"Language-Team: Brazilian Portuguese <https://br.gnome.org/traducao/>\n"
 "Language: pt_BR\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Gtranslator 49.0\n"
+"X-Generator: Gtranslator 51.0\n"
 "X-Project-Style: gnome\n"
 "X-DL-Team: pt_BR\n"
 "X-DL-Module: file-roller\n"
@@ -42,8 +42,8 @@ msgstr ""
 "X-DL-State: Translating\n"
 
 #: data/org.gnome.FileRoller.desktop.in.in:2
-#: data/org.gnome.FileRoller.metainfo.xml.in:9 src/fr-application-menu.c:131
-#: src/fr-application.c:472 src/fr-window.c:1869 src/fr-window.c:4627
+#: data/org.gnome.FileRoller.metainfo.xml.in:9 src/fr-application-menu.c:132
+#: src/fr-application.c:470 src/fr-window.c:1867 src/fr-window.c:4625
 msgid "File Roller"
 msgstr "File Roller"
 
@@ -201,10 +201,19 @@ msgstr ""
 "Se deve mostrar outras opções. Se definido, as opções extras serão mostradas."
 
 #: data/org.gnome.FileRoller.gschema.xml:194
+#: data/org.gnome.FileRoller.gschema.xml:204
 msgid "Default volume size"
 msgstr "Tamanho padrão do volume"
 
 #: data/org.gnome.FileRoller.gschema.xml:195
+msgid ""
+"The default size for volumes. DEPRECATED: This key is deprecated and "
+"ignored. Use split-volume-size instead."
+msgstr ""
+"O valor padrão para volumes. Obsoleta: esta chave está obsoleta e ignorada. "
+"Use split-volume-size ao invés."
+
+#: data/org.gnome.FileRoller.gschema.xml:205
 msgid "The default size for volumes."
 msgstr "O tamanho padrão para volumes."
 
@@ -265,72 +274,72 @@ msgstr "Extrair para…"
 msgid "Extract the selected archive"
 msgstr "Extrair o pacote selecionado"
 
-#: src/dlg-add.c:103
+#: src/dlg-add.c:102
 msgid "Could not add the files to the archive"
 msgstr "Não foi possível adicionar os arquivos ao pacote"
 
-#: src/dlg-add.c:104
+#: src/dlg-add.c:103
 #, c-format
 msgid "You don’t have the right permissions to read files from folder “%s”"
 msgstr "Você não possui as permissões corretas para ler arquivos da pasta “%s”"
 
-#: src/dlg-add.c:187
+#: src/dlg-add.c:186
 msgctxt "Window title"
 msgid "Add"
 msgstr "Adicionar"
 
-#: src/dlg-add.c:748
+#: src/dlg-add.c:747
 msgctxt "Window title"
 msgid "Options"
 msgstr "Opções"
 
-#: src/dlg-add.c:759
+#: src/dlg-add.c:758
 msgid "_Apply"
 msgstr "_Aplicar"
 
-#: src/dlg-add.c:882
+#: src/dlg-add.c:881
 msgctxt "Window title"
 msgid "Save Options"
 msgstr "Salvar opções"
 
-#: src/dlg-add.c:883
+#: src/dlg-add.c:882
 msgid "_Options Name:"
 msgstr "Nome das _opções:"
 
-#: src/dlg-ask-password.c:117
+#: src/dlg-ask-password.c:114
 msgctxt "Window title"
 msgid "Password"
 msgstr "Senha"
 
-#: src/dlg-ask-password.c:123
+#: src/dlg-ask-password.c:120
 msgid "_OK"
 msgstr "_OK"
 
 #. Translators: %s is a filename
-#: src/dlg-ask-password.c:146
+#: src/dlg-ask-password.c:143
 #, c-format
 msgid "Password required for “%s”"
 msgstr "Senha necessária para “%s”"
 
-#: src/dlg-ask-password.c:155
+#: src/dlg-ask-password.c:152
 msgid "Wrong password."
 msgstr "Senha incorreta."
 
-#: src/dlg-batch-add.c:110 src/fr-application.c:248 src/fr-application.c:286
-#: src/fr-application.c:582
+#: src/dlg-batch-add.c:109 src/fr-application.c:246 src/fr-application.c:284
+#: src/fr-application.c:580
 msgid "Compress"
 msgstr "Comprimir"
 
-#: src/dlg-delete.c:127 src/ui/menus.ui:44 src/ui/menus.ui:80
+#: src/dlg-delete.c:124 src/ui/menus.ui:44 src/ui/menus.ui:80
 #: src/ui/menus.ui:116
 msgid "Delete"
 msgstr "Excluir"
 
-#: src/dlg-delete.c:133
+#: src/dlg-delete.c:130
 msgid "_Delete"
 msgstr "E_xcluir"
 
-#: src/dlg-extract.c:92 src/fr-window.c:6019
+#: src/dlg-extract.c:92 src/fr-window.c:6021
 #, c-format
 msgid ""
 "Destination folder “%s” does not exist.\n"
@@ -341,17 +350,17 @@ msgstr ""
 "\n"
 "Você deseja criá-la?"
 
-#: src/dlg-extract.c:99 src/fr-window.c:6026
+#: src/dlg-extract.c:99 src/fr-window.c:6028
 msgid "Create _Folder"
 msgstr "Criar _pasta"
 
 #: src/dlg-extract.c:139 src/dlg-extract.c:171 src/dlg-extract.c:200
-#: src/fr-window.c:5922 src/fr-window.c:5927 src/fr-window.c:6049
-#: src/fr-window.c:6067 src/fr-window.c:6072
+#: src/fr-window.c:5924 src/fr-window.c:5929 src/fr-window.c:6051
+#: src/fr-window.c:6069 src/fr-window.c:6074
 msgid "Extraction not performed"
 msgstr "Extração não realizada"
 
-#: src/dlg-extract.c:140 src/fr-window.c:6044
+#: src/dlg-extract.c:140 src/fr-window.c:6046
 #, c-format
 msgid "Could not create the destination folder: %s."
 msgstr "Não foi possível criar a pasta de destino: %s."
@@ -363,14 +372,14 @@ msgid ""
 msgstr ""
 "Você não possui as permissões corretas para extrair pacotes na pasta “%s”"
 
-#: src/dlg-extract.c:324 src/fr-application.c:322 src/fr-application.c:348
-#: src/fr-application.c:605
+#: src/dlg-extract.c:324 src/fr-application.c:320 src/fr-application.c:346
+#: src/fr-application.c:603
 msgctxt "Window title"
 msgid "Extract"
 msgstr "Extrair"
 
-#: src/dlg-open-with.c:57 src/fr-new-archive-dialog.c:297 src/fr-window.c:7996
-#: src/fr-window.c:8158 src/fr-window.c:8192 src/fr-window.c:8507
+#: src/dlg-open-with.c:53 src/fr-new-archive-dialog.c:294 src/fr-window.c:7998
+#: src/fr-window.c:8160 src/fr-window.c:8194 src/fr-window.c:8509
 msgid "Could not perform the operation"
 msgstr "Não foi possível executar a operação"
 
@@ -380,9 +389,9 @@ msgstr "Houve um erro interno tentando procurar por aplicativos:"
 
 #: src/dlg-package-installer.c:265 src/dlg-package-installer.c:284
 #: src/dlg-package-installer.c:293 src/dlg-package-installer.c:322
-#: src/fr-archive.c:746 src/fr-archive.c:774 src/fr-new-archive-dialog.c:240
-#: src/fr-new-archive-dialog.c:760 src/fr-window.c:3586 src/fr-window.c:6787
-#: src/fr-window.c:7153 src/fr-window.c:8732
+#: src/fr-archive.c:744 src/fr-archive.c:772 src/fr-new-archive-dialog.c:237
+#: src/fr-new-archive-dialog.c:759 src/fr-window.c:3584 src/fr-window.c:6789
+#: src/fr-window.c:7155 src/fr-window.c:8734
 msgid "Archive type not supported."
 msgstr "Não há suporte a este tipo de pacote."
 
@@ -403,30 +412,30 @@ msgstr "Não foi possível abrir esse tipo de arquivo"
 msgid "_Search Command"
 msgstr "_Pesquisar comando"
 
-#: src/dlg-password.c:92 src/ui/new-archive-dialog.ui:82
+#: src/dlg-password.c:88 src/ui/new-archive-dialog.ui:82
 msgid "Password"
 msgstr "Senha"
 
-#: src/dlg-password.c:104
+#: src/dlg-password.c:100
 #, c-format
 msgid "Enter a password for “%s”"
 msgstr "Digite a senha para “%s”"
 
-#: src/dlg-prop.c:72
+#: src/dlg-prop.c:70
 msgid "Properties"
 msgstr "Propriedades"
 
-#: src/dlg-prop.c:121 src/fr-window.c:1480 src/fr-window.c:1508
+#: src/dlg-prop.c:119 src/fr-window.c:1478 src/fr-window.c:1506
 msgid "%d %B %Y, %H:%M"
 msgstr "%d %B %Y, %H:%M"
 
-#: src/dlg-update.c:172
+#: src/dlg-update.c:169
 #, c-format
 msgid "Update the file “%s” in the archive “%s”?"
 msgstr "Atualizar o arquivo “%s” no pacote “%s”?"
 
 #. secondary text
-#: src/dlg-update.c:184 src/dlg-update.c:210
+#: src/dlg-update.c:181 src/dlg-update.c:207
 #, c-format
 msgid ""
 "The file has been modified with an external application. If you don’t update "
@@ -441,29 +450,29 @@ msgstr[1] ""
 "%d arquivos foram modificados por um aplicativo externo. Se você não "
 "atualizar os arquivos no pacote, todas as suas alterações serão perdidas."
 
-#: src/dlg-update.c:200
+#: src/dlg-update.c:197
 #, c-format
 msgid "Update the files in the archive “%s”?"
 msgstr "Atualizar os arquivos no pacote “%s”?"
 
-#: src/dlg-update.c:315 src/dlg-update.c:329
+#: src/dlg-update.c:312 src/dlg-update.c:326
 msgid "_Update"
 msgstr "_Atualizar"
 
-#: src/dlg-update.c:319
+#: src/dlg-update.c:316
 msgctxt "Window title"
 msgid "Update"
 msgstr "Atualizar"
 
-#: src/fr-application-menu.c:134
+#: src/fr-application-menu.c:135
 msgid "Copyright © 2001–2023 Free Software Foundation, Inc."
 msgstr "Copyright © 2001–2023 Free Software Foundation, Inc."
 
-#: src/fr-application-menu.c:135
+#: src/fr-application-menu.c:136
 msgid "An archive manager for GNOME."
 msgstr "Um gerenciador de pacotes para o GNOME."
 
-#: src/fr-application-menu.c:141
+#: src/fr-application-menu.c:142
 msgid "translator-credits"
 msgstr ""
 "Marcus Brito <pazu@animegaiden.com.br>\n"
@@ -480,110 +489,111 @@ msgstr ""
 "Isis Binder <isis.binder@gmail.com>\n"
 "Rafael Fontenelle <rafaelff@gnome.org>\n"
 "Enrico Nicoletto <hiko@duck.com>\n"
-"Daniel Dias Rodrigues <danieldiasr@gmail.com>"
+"Daniel Dias Rodrigues <danieldiasr@gmail.com>\n"
+"Juliano de Souza Camargo <julianosc@pm.me>"
 
-#: src/fr-application.c:58
+#: src/fr-application.c:56
 msgid "Add files to the specified archive and quit the program"
 msgstr "Adiciona arquivos ao pacote especificado e sai do programa"
 
-#: src/fr-application.c:59
+#: src/fr-application.c:57
 msgid "ARCHIVE"
 msgstr "PACOTE"
 
-#: src/fr-application.c:62
+#: src/fr-application.c:60
 msgid "Add files asking the name of the archive and quit the program"
 msgstr "Adiciona arquivos perguntando o nome do pacote e sai do programa"
 
-#: src/fr-application.c:66
+#: src/fr-application.c:64
 msgid "Extract archives to the specified folder and quit the program"
 msgstr "Extrai pacotes para a pasta especificada e sai do programa"
 
-#: src/fr-application.c:67 src/fr-application.c:79
+#: src/fr-application.c:65 src/fr-application.c:77
 msgid "FOLDER"
 msgstr "PASTA"
 
-#: src/fr-application.c:70
+#: src/fr-application.c:68
 msgid "Extract archives asking the destination folder and quit the program"
 msgstr "Extrai pacotes perguntando a pasta de destino e sai do programa"
 
-#: src/fr-application.c:74
+#: src/fr-application.c:72
 msgid ""
 "Extract the contents of the archives in the archive folder and quit the "
 "program"
 msgstr "Extrai o conteúdo dos pacotes na pasta do pacote e sai do programa"
 
-#: src/fr-application.c:78
+#: src/fr-application.c:76
 msgid "Default folder to use for the “--add” and “--extract” commands"
 msgstr "A pasta padrão para usar para os comandos “--add” e “--extract”"
 
-#: src/fr-application.c:82
+#: src/fr-application.c:80
 msgid "Create destination folder without asking confirmation"
 msgstr "Cria a pasta de destino sem pedir confirmação"
 
-#: src/fr-application.c:86
+#: src/fr-application.c:84
 msgid "Use the notification system to notify the operation completion"
 msgstr "Usar o sistema de notificação para notificar a finalização da operação"
 
-#: src/fr-application.c:89
+#: src/fr-application.c:87
 msgid "Start as a service"
 msgstr "Iniciar como um serviço"
 
-#: src/fr-application.c:92
+#: src/fr-application.c:90
 msgid "Show version"
 msgstr "Mostra versão"
 
-#: src/fr-application.c:491
+#: src/fr-application.c:489
 msgid "— Create and modify an archive"
 msgstr "— Cria e modifica um pacote"
 
-#: src/fr-archive.c:1884
+#: src/fr-archive.c:1882
 msgid "You don’t have the right permissions."
 msgstr "Você não possui as permissões corretas."
 
-#: src/fr-archive.c:1884
+#: src/fr-archive.c:1882
 msgid "This archive type cannot be modified"
 msgstr "Este tipo de pacote não pode ser modificado"
 
-#: src/fr-archive.c:1898 src/fr-new-archive-dialog.c:886
+#: src/fr-archive.c:1896 src/fr-new-archive-dialog.c:885
 msgid "You can’t add an archive to itself."
 msgstr "Você não pode adicionar um pacote a ele mesmo."
 
 #. Translators: %s is a filename.
-#: src/fr-command-7z.c:296 src/fr-command-rar.c:539 src/fr-command-tar.c:328
+#: src/fr-command-7z.c:299 src/fr-command-rar.c:542 src/fr-command-tar.c:327
 #, c-format
 msgid "Adding “%s”"
 msgstr "Adicionando “%s”"
 
 #. Translators: %s is a filename.
-#: src/fr-command-7z.c:450 src/fr-command-rar.c:671 src/fr-command-tar.c:449
+#: src/fr-command-7z.c:453 src/fr-command-rar.c:674 src/fr-command-tar.c:448
 #, c-format
 msgid "Extracting “%s”"
 msgstr "Extraindo “%s”"
 
 #. Translators: %s is a filename.
-#: src/fr-command-rar.c:620 src/fr-command-tar.c:394
+#: src/fr-command-rar.c:623 src/fr-command-tar.c:393
 #, c-format
 msgid "Removing “%s”"
 msgstr "Removendo “%s”"
 
-#: src/fr-command-rar.c:813
+#: src/fr-command-rar.c:816
 #, c-format
 msgid "Could not find the volume: %s"
 msgstr "Não foi possível localizar o volume: %s"
 
-#: src/fr-command-tar.c:404
+#: src/fr-command-tar.c:403
 msgid "Deleting files from archive"
 msgstr "Excluindo arquivos do pacote"
 
-#: src/fr-command-tar.c:509
+#: src/fr-command-tar.c:508
 msgid "Recompressing archive"
 msgstr "Comprimindo pacote novamente"
 
-#: src/fr-command-tar.c:849
+#: src/fr-command-tar.c:847
 msgid "Decompressing archive"
 msgstr "Descomprimindo pacote"
 
-#: src/fr-command.c:604
+#: src/fr-command.c:605
 #, c-format
 msgid "Archive not found"
 msgstr "Pacote não localizado"
@@ -622,44 +632,44 @@ msgid "Parent location"
 msgstr "Localização superior"
 
 #. Translators: after the colon there is a folder name.
-#: src/fr-location-bar.c:236 src/fr-window.c:4986
+#: src/fr-location-bar.c:236 src/fr-window.c:4988
 msgid "_Location:"
 msgstr "_Localização:"
 
-#: src/fr-new-archive-dialog.c:343 src/fr-new-archive-dialog.c:395
+#: src/fr-new-archive-dialog.c:340 src/fr-new-archive-dialog.c:392
 msgctxt "Window title"
 msgid "New Archive"
 msgstr "Novo pacote"
 
-#: src/fr-new-archive-dialog.c:713
+#: src/fr-new-archive-dialog.c:712
 msgid "Could not delete the old archive."
 msgstr "Não foi possível excluir o pacote antigo."
 
-#: src/fr-new-archive-dialog.c:786 src/fr-new-archive-dialog.c:802
-#: src/fr-new-archive-dialog.c:842 src/fr-new-archive-dialog.c:861
-#: src/fr-new-archive-dialog.c:884 src/fr-window.c:2748
+#: src/fr-new-archive-dialog.c:785 src/fr-new-archive-dialog.c:801
+#: src/fr-new-archive-dialog.c:841 src/fr-new-archive-dialog.c:860
+#: src/fr-new-archive-dialog.c:883 src/fr-window.c:2746
 msgid "Could not create the archive"
 msgstr "Não foi possível criar o pacote"
 
-#: src/fr-new-archive-dialog.c:788
+#: src/fr-new-archive-dialog.c:787
 msgid "You have to specify an archive name."
 msgstr "Você deve especificar um nome para o pacote."
 
-#: src/fr-new-archive-dialog.c:844
+#: src/fr-new-archive-dialog.c:843
 msgid "You don’t have permission to create an archive in this folder"
 msgstr "Você não possui permissão para criar um pacote nesta pasta"
 
 #. Translators: the name references to a filename.  This message can appear when renaming a file.
-#: src/fr-new-archive-dialog.c:863 src/glib-utils.c:1182
+#: src/fr-new-archive-dialog.c:862 src/glib-utils.c:980
 msgid "New name is the same as old one, please type other name."
 msgstr "O novo nome é o mesmo que um antigo, por favor, digite outro nome."
 
-#: src/fr-new-archive-dialog.c:912
+#: src/fr-new-archive-dialog.c:911
 #, c-format
 msgid "A file named “%s” already exists.  Do you want to replace it?"
 msgstr "O arquivo “%s” já existe. Você deseja sobrescrevê-lo?"
 
-#: src/fr-new-archive-dialog.c:913
+#: src/fr-new-archive-dialog.c:912
 #, c-format
 msgid ""
 "The file already exists in “%s”.  Replacing it will overwrite its contents."
@@ -667,201 +677,201 @@ msgstr ""
 "O arquivo já existe em “%s”.  Ao substituí-lo, estará sobrescrevendo seu "
 "conteúdo."
 
-#: src/fr-new-archive-dialog.c:920 src/fr-window.c:5841
+#: src/fr-new-archive-dialog.c:919 src/fr-window.c:5843
 msgid "_Replace"
 msgstr "_Substituir"
 
 #. Translators: this is the name of the home directory.
-#: src/fr-places-sidebar.c:497 src/fr-window.c:4980
+#: src/fr-places-sidebar.c:497 src/fr-window.c:4982
 msgid "Home"
 msgstr "Pasta pessoal"
 
-#: src/fr-window-actions-callbacks.c:330
+#: src/fr-window-actions-callbacks.c:331
 msgctxt "Window title"
 msgid "Open"
 msgstr "Abrir"
 
-#: src/fr-window-actions-callbacks.c:342
+#: src/fr-window-actions-callbacks.c:343
 msgid "All archives"
 msgstr "Todos os pacotes"
 
-#: src/fr-window-actions-callbacks.c:349
+#: src/fr-window-actions-callbacks.c:350
 msgid "All files"
 msgstr "Todos os arquivos"
 
-#: src/fr-window.c:1109
+#: src/fr-window.c:1107
 msgid "Operation completed"
 msgstr "Operação concluída"
 
-#: src/fr-window.c:1488
+#: src/fr-window.c:1486
 msgid "Folder"
 msgstr "Pasta"
 
-#: src/fr-window.c:1876
+#: src/fr-window.c:1874
 msgid "[read only]"
 msgstr "[somente leitura]"
 
 #. Translators: %s is a filename
-#: src/fr-window.c:2050 src/fr-window.c:2088
+#: src/fr-window.c:2048 src/fr-window.c:2086
 #, c-format
 msgid "Creating “%s”"
 msgstr "Criando “%s”"
 
 #. Translators: %s is a filename
-#: src/fr-window.c:2054
+#: src/fr-window.c:2052
 #, c-format
 msgid "Loading “%s”"
 msgstr "Carregando “%s”"
 
 #. Translators: %s is a filename
-#: src/fr-window.c:2058
+#: src/fr-window.c:2056
 #, c-format
 msgid "Reading “%s”"
 msgstr "Lendo “%s”"
 
 #. Translators: %s is a filename
-#: src/fr-window.c:2062
+#: src/fr-window.c:2060
 #, c-format
 msgid "Deleting the files from “%s”"
 msgstr "Excluindo arquivos de “%s”"
 
 #. Translators: %s is a filename
-#: src/fr-window.c:2066
+#: src/fr-window.c:2064
 #, c-format
 msgid "Testing “%s”"
 msgstr "Testando “%s”"
 
-#: src/fr-window.c:2069
+#: src/fr-window.c:2067
 msgid "Getting the file list"
 msgstr "Obtendo a lista de arquivos"
 
 #. Translators: %s is a filename
-#: src/fr-window.c:2073
+#: src/fr-window.c:2071
 #, c-format
 msgid "Copying the files to add to “%s”"
 msgstr "Copiando os arquivos para adicionar a “%s”"
 
 #. Translators: %s is a filename
-#: src/fr-window.c:2077
+#: src/fr-window.c:2075
 #, c-format
 msgid "Adding the files to “%s”"
 msgstr "Adicionando arquivos a “%s”"
 
 #. Translators: %s is a filename
-#: src/fr-window.c:2081
+#: src/fr-window.c:2079
 #, c-format
 msgid "Extracting the files from “%s”"
 msgstr "Extraindo arquivos de “%s”"
 
-#: src/fr-window.c:2084
+#: src/fr-window.c:2082
 msgid "Copying the extracted files to the destination"
 msgstr "Copiando os arquivos extraídos para seu destino"
 
 #. Translators: %s is a filename
-#: src/fr-window.c:2093
+#: src/fr-window.c:2091
 #, c-format
 msgid "Saving “%s”"
 msgstr "Salvando “%s”"
 
 #. Translators: %s is a filename
-#: src/fr-window.c:2100
+#: src/fr-window.c:2098
 #, c-format
 msgid "Renaming the files in “%s”"
 msgstr "Renomear os arquivos em “%s”"
 
 #. Translators: %s is a filename
-#: src/fr-window.c:2104
+#: src/fr-window.c:2102
 #, c-format
 msgid "Updating the files in “%s”"
 msgstr "Atualizar os arquivos em “%s”"
 
-#: src/fr-window.c:2399
+#: src/fr-window.c:2397
 #, c-format
 msgid "%d file remaining"
 msgid_plural "%'d files remaining"
 msgstr[0] "%d arquivo restante"
 msgstr[1] "%'d arquivos restantes"
 
-#: src/fr-window.c:2403 src/fr-window.c:3045
+#: src/fr-window.c:2401 src/fr-window.c:3043
 msgid "Please wait…"
 msgstr "Por favor, aguarde…"
 
-#: src/fr-window.c:2513
+#: src/fr-window.c:2511
 msgid "Extraction completed successfully"
 msgstr "Extração concluída com sucesso"
 
-#: src/fr-window.c:2516
+#: src/fr-window.c:2514
 msgid "_Show the Files"
 msgstr "_Mostrar os arquivos"
 
 #. Translators: %s is a filename
-#: src/fr-window.c:2534 src/fr-window.c:5340
+#: src/fr-window.c:2532 src/fr-window.c:5342
 #, c-format
 msgid "“%s” created successfully"
 msgstr "“%s” criado com sucesso"
 
-#: src/fr-window.c:2541
+#: src/fr-window.c:2539
 msgid "_Open the Archive"
 msgstr "_Abrir o pacote"
 
-#: src/fr-window.c:2631 src/fr-window.c:2805
+#: src/fr-window.c:2629 src/fr-window.c:2803
 msgid "Command exited abnormally."
 msgstr "O comando saiu de modo anormal."
 
-#: src/fr-window.c:2753
+#: src/fr-window.c:2751
 msgid "An error occurred while extracting files."
 msgstr "Ocorreu um erro ao extrair os arquivos."
 
-#: src/fr-window.c:2759 src/gtk-utils.c:719
+#: src/fr-window.c:2757 src/gtk-utils.c:717
 #, c-format
 msgid "Could not open “%s”"
 msgstr "Não foi possível abrir “%s”"
 
-#: src/fr-window.c:2764
+#: src/fr-window.c:2762
 msgid "An error occurred while loading the archive."
 msgstr "Ocorreu um erro ao carregar o pacote."
 
-#: src/fr-window.c:2768
+#: src/fr-window.c:2766
 msgid "An error occurred while deleting files from the archive."
 msgstr "Ocorreu um erro ao excluir os arquivos do pacote."
 
-#: src/fr-window.c:2774
+#: src/fr-window.c:2772
 msgid "An error occurred while adding files to the archive."
 msgstr "Ocorreu um erro ao adicionar os arquivos ao pacote."
 
-#: src/fr-window.c:2778
+#: src/fr-window.c:2776
 msgid "An error occurred while testing archive."
 msgstr "Ocorreu um erro ao testar o pacote."
 
-#: src/fr-window.c:2783
+#: src/fr-window.c:2781
 msgid "An error occurred while saving the archive."
 msgstr "Ocorreu um erro ao salvar o pacote."
 
-#: src/fr-window.c:2787
+#: src/fr-window.c:2785
 msgid "An error occurred while renaming the files."
 msgstr "Ocorreu um erro ao renomear os arquivos."
 
-#: src/fr-window.c:2791
+#: src/fr-window.c:2789
 msgid "An error occurred while updating the files."
 msgstr "Ocorreu um erro ao atualizar os arquivos."
 
-#: src/fr-window.c:2795
+#: src/fr-window.c:2793
 msgid "An error occurred."
 msgstr "Ocorreu um erro."
 
-#: src/fr-window.c:2801
+#: src/fr-window.c:2799
 msgid "Command not found."
 msgstr "Comando não localizado."
 
-#: src/fr-window.c:2979
+#: src/fr-window.c:2977
 msgid "Test Result"
 msgstr "Resultado do teste"
 
-#: src/fr-window.c:3737 src/fr-window.c:4875 src/fr-window.c:6586
+#: src/fr-window.c:3735 src/fr-window.c:4877 src/fr-window.c:6588
 msgid "New Archive"
 msgstr "Novo pacote"
 
-#: src/fr-window.c:3775
+#: src/fr-window.c:3773
 msgid ""
 "Do you want to add this file to the current archive or open it as a new "
 "archive?"
@@ -869,127 +879,127 @@ msgstr ""
 "Você deseja adicionar este arquivo ao pacote atual ou abri-lo como um novo "
 "pacote?"
 
-#: src/fr-window.c:3799
+#: src/fr-window.c:3797
 msgid "Do you want to create a new archive with these files?"
 msgstr "Você deseja criar um novo pacote com estes arquivos?"
 
-#: src/fr-window.c:3802
+#: src/fr-window.c:3800
 msgid "Create _Archive"
 msgstr "Criar p_acote"
 
-#: src/fr-window.c:4074
+#: src/fr-window.c:4072
 msgid "Folders"
 msgstr "Pastas"
 
-#: src/fr-window.c:4124 src/ui/file-selector.ui:116
+#: src/fr-window.c:4122 src/ui/file-selector.ui:116
 msgctxt "File"
 msgid "Size"
 msgstr "Tamanho"
 
-#: src/fr-window.c:4125
+#: src/fr-window.c:4123
 msgctxt "File"
 msgid "Type"
 msgstr "Tipo"
 
-#: src/fr-window.c:4126 src/ui/file-selector.ui:135
+#: src/fr-window.c:4124 src/ui/file-selector.ui:135
 msgctxt "File"
 msgid "Modified"
 msgstr "Modificado"
 
-#: src/fr-window.c:4127
+#: src/fr-window.c:4125
 msgctxt "File"
 msgid "Location"
 msgstr "Localização"
 
-#: src/fr-window.c:4136 src/ui/file-selector.ui:80
+#: src/fr-window.c:4134 src/ui/file-selector.ui:80
 msgctxt "File"
 msgid "Name"
 msgstr "Nome"
 
-#: src/fr-window.c:4864
+#: src/fr-window.c:4866
 msgid "No Archive Opened"
 msgstr "Nenhum pacote aberto"
 
-#: src/fr-window.c:4865
+#: src/fr-window.c:4867
 msgid "Open an archive or create a new one."
 msgstr "Abra um pacote ou crie um novo."
 
-#: src/fr-window.c:4870 src/fr-window.c:5345 src/ui/menus.ui:7
+#: src/fr-window.c:4872 src/fr-window.c:5347 src/ui/menus.ui:7
 #: src/ui/menus.ui:52 src/ui/menus.ui:88
 msgctxt "Action"
 msgid "Open"
 msgstr "Abrir"
 
-#: src/fr-window.c:4925
+#: src/fr-window.c:4927
 msgctxt "Action"
 msgid "_Extract…"
 msgstr "_Extrair…"
 
-#: src/fr-window.c:4930
+#: src/fr-window.c:4932
 msgid "Extract Files"
 msgstr "Extrair arquivos"
 
-#: src/fr-window.c:4934
+#: src/fr-window.c:4936
 msgctxt "Action"
 msgid "Add Files"
 msgstr "Adicionar arquivos"
 
-#: src/fr-window.c:4951
+#: src/fr-window.c:4953
 msgid "Main Menu"
 msgstr "Menu principal"
 
-#: src/fr-window.c:4959
+#: src/fr-window.c:4961
 msgid "Search"
 msgstr "Localizar"
 
-#: src/fr-window.c:4974
+#: src/fr-window.c:4976
 msgid "Back"
 msgstr "Voltar"
 
-#: src/fr-window.c:4976
+#: src/fr-window.c:4978
 msgid "Forward"
 msgstr "Avançar"
 
-#: src/fr-window.c:4978
+#: src/fr-window.c:4980
 msgid "Up"
 msgstr "Para cima"
 
-#: src/fr-window.c:5829
+#: src/fr-window.c:5831
 #, c-format
 msgid "Replace file “%s”?"
 msgstr "Substituir arquivo “%s”?"
 
-#: src/fr-window.c:5832
+#: src/fr-window.c:5834
 #, c-format
 msgid "Another file with the same name already exists in “%s”."
 msgstr "Já existe outro arquivo com o mesmo nome em “%s”."
 
-#: src/fr-window.c:5838
+#: src/fr-window.c:5840
 msgid "Replace _All"
 msgstr "Substituir _todos"
 
-#: src/fr-window.c:5839
+#: src/fr-window.c:5841
 msgid "Replace _Nothing"
 msgstr "Substituir _nada"
 
-#: src/fr-window.c:5840
+#: src/fr-window.c:5842
 msgid "_Skip"
 msgstr "_Ignorar"
 
-#: src/fr-window.c:6779 src/fr-window.c:7145
+#: src/fr-window.c:6781 src/fr-window.c:7147
 #, c-format
 msgid "Could not save the archive “%s”"
 msgstr "Não foi possível salvar o pacote “%s”"
 
-#: src/fr-window.c:6911
+#: src/fr-window.c:6913
 msgid "Save"
 msgstr "Salvar"
 
-#: src/fr-window.c:7238
+#: src/fr-window.c:7240
 msgid "Last Output"
 msgstr "Última saída"
 
-#: src/fr-window.c:7473
+#: src/fr-window.c:7475
 #, c-format
 msgid ""
 "A folder named “%s” already exists.\n"
@@ -1000,11 +1010,11 @@ msgstr ""
 "\n"
 "%s"
 
-#: src/fr-window.c:7473 src/fr-window.c:7475
+#: src/fr-window.c:7475 src/fr-window.c:7477
 msgid "Please use a different name."
 msgstr "Por favor, use um nome diferente."
 
-#: src/fr-window.c:7475
+#: src/fr-window.c:7477
 #, c-format
 msgid ""
 "A file named “%s” already exists.\n"
@@ -1015,65 +1025,65 @@ msgstr ""
 "\n"
 "%s"
 
-#: src/fr-window.c:7547 src/fr-window.c:7562
+#: src/fr-window.c:7549 src/fr-window.c:7564
 msgid "Could not rename the folder"
 msgstr "Não foi possível renomear a pasta"
 
-#: src/fr-window.c:7547 src/fr-window.c:7562
+#: src/fr-window.c:7549 src/fr-window.c:7564
 msgid "Could not rename the file"
 msgstr "Não foi possível renomear o arquivo"
 
-#: src/fr-window.c:7650
+#: src/fr-window.c:7652
 msgid "Rename"
 msgstr "Renomear"
 
-#: src/fr-window.c:7651
+#: src/fr-window.c:7653
 msgid "_New folder name:"
 msgstr "N_ovo nome da pasta:"
 
-#: src/fr-window.c:7651
+#: src/fr-window.c:7653
 msgid "_New file name:"
 msgstr "_Novo nome do arquivo:"
 
-#: src/fr-window.c:7655
+#: src/fr-window.c:7657
 msgid "_Rename"
 msgstr "_Renomear"
 
-#: src/fr-window.c:7998
+#: src/fr-window.c:8000
 msgid "Source and destination are the same."
 msgstr "Origem e destino são os mesmos."
 
 #. Translators: %s are archive filenames
-#: src/fr-window.c:8047
+#: src/fr-window.c:8049
 #, c-format
 msgid "Moving the files from “%s” to “%s”"
 msgstr "Movendo os arquivos de “%s” para “%s”"
 
 #. Translators: %s are archive filenames
-#: src/fr-window.c:8050
+#: src/fr-window.c:8052
 #, c-format
 msgid "Copying the files from “%s” to “%s”"
 msgstr "Copiando os arquivos de “%s” para “%s”"
 
-#: src/fr-window.c:8128
+#: src/fr-window.c:8130
 msgid "Paste Selection"
 msgstr "Colar seleção"
 
-#: src/fr-window.c:8129
+#: src/fr-window.c:8131
 msgid "_Destination folder:"
 msgstr "Pasta de _destino:"
 
-#: src/fr-window.c:8133
+#: src/fr-window.c:8135
 msgid "_Paste"
 msgstr "_Colar"
 
 #. Translators: the name references to a filename.  This message can appear when renaming a file.
-#: src/glib-utils.c:1177
+#: src/glib-utils.c:975
 msgid "New name is void, please type a name."
 msgstr "O novo nome está vazio, por favor, digite um nome."
 
 #. Translators: the %s references to a filename.  This message can appear when renaming a file.
-#: src/glib-utils.c:1187
+#: src/glib-utils.c:985
 #, c-format
 msgid ""
 "Name “%s” is not valid because it contains at least one of the following "
@@ -1082,11 +1092,11 @@ msgstr ""
 "O nome “%s” não é válido porque contêm pelo menos um dos seguintes "
 "caracteres: %s, por favor, digite outro nome."
 
-#: src/gtk-utils.c:213
+#: src/gtk-utils.c:211
 msgid "C_ommand Line Output:"
 msgstr "Saída da _linha de comando:"
 
-#: src/gtk-utils.c:368
+#: src/gtk-utils.c:366
 msgid "Change password visibility"
 msgstr "Alterar visibilidade da senha"
 
