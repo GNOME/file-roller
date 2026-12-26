@@ -3,1087 +3,1377 @@
 # Copyright (C) 2003 Mətin Əmirov
 # This file is distributed under the same license as the file-roller package.
 # Mətin Əmirov <metin@karegen.com>, 2003, 2004.
+# Ramal Rahimov <jhonaluman@gmail.com>, 2026.
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: file-roller.HEAD.az\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2005-08-27 22:29+0200\n"
-"PO-Revision-Date: 2004-08-17 22:26+0300\n"
-"Last-Translator: Mətin Əmirov <metin@karegen.com>\n"
-"Language-Team: Azerbaijani <translation-team-az@lists.sourceforge.net>\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/file-roller/issues/\n"
+"POT-Creation-Date: 2023-12-03 10:52+0000\n"
+"PO-Revision-Date: 2026-12-26 19:30+0300\n"
+"Last-Translator: Ramal Rahimov <jhonaluman@gmail.com>\n"
+"Language-Team: Azerbaijan Linux Community <https://azelinux.com>\n"
 "Language: az\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: KBabel 1.3.1\n"
 
-#: ../component/File_Roller_Component.server.in.in.h:1
-#: ../nautilus/nautilus-fileroller.c:297
-msgid "Create Archive..."
-msgstr "Arxiv Yarat..."
-
-#: ../component/File_Roller_Component.server.in.in.h:2
-#: ../nautilus/nautilus-fileroller.c:259
-msgid "Extract Here"
-msgstr "Buraya Aç"
-
-#: ../component/File_Roller_Component.server.in.in.h:3
-msgid "File Roller Component add operations"
-msgstr "Fayl Roller Tərkib hissəsi və əməliyyatlar"
-
-#: ../component/File_Roller_Component.server.in.in.h:4
-msgid "File Roller Component extract operations"
-msgstr "Fayl Roller Tərkib hissəsi açma əməliyyatları"
-
-#: ../component/File_Roller_Component.server.in.in.h:5
-msgid "File roller component"
-msgstr "Fayl Roller Tərkib hissəsi"
-
-#: ../data/glade/file-roller.glade.h:1
-msgid ""
-"<i><b>Note:</b> the password will be used to encrypt files you add to the "
-"current archive, and to decrypt files you extract from the current archive. "
-"When the archive is closed the password will be deleted.</i>"
-msgstr ""
-"<i><b>Qeyd:</b> şifrə, fayllarınızı arxivə əlavə edəndə və arxivdən açanda "
-"şifrələmək üçün istifadə ediləcəkdir. Arxiv bağlananda şifrə silinəcəkdir.</"
-"i>"
-
-#: ../data/glade/file-roller.glade.h:2
-msgid "A_vailable application:"
-msgstr "Mö_vcud proqram:"
-
-#: ../data/glade/file-roller.glade.h:3
-msgid "C_reate"
-msgstr "_Yarat"
-
-#: ../data/glade/file-roller.glade.h:4
-msgid "Create Archive"
-msgstr "Arxiv Yarat"
-
-#: ../data/glade/file-roller.glade.h:5
-msgid "Delete"
-msgstr "Sil"
-
-#: ../data/glade/file-roller.glade.h:6
-msgid "Load Options"
-msgstr "Seçimləri Yüklə"
-
-#: ../data/glade/file-roller.glade.h:7 ../src/window.c:2727
-msgid "Location"
-msgstr "Mövqe"
-
-#. current location
-#: ../data/glade/file-roller.glade.h:8 ../src/window.c:3619
-msgid "Location:"
-msgstr "Mövqe:"
-
-#: ../data/glade/file-roller.glade.h:9
-msgid "Open Files"
-msgstr "Faylları Aç"
-
-#: ../data/glade/file-roller.glade.h:10
-msgid "Password"
-msgstr "Şifrə"
-
-#: ../data/glade/file-roller.glade.h:11
-msgid "R_ecent applications:"
-msgstr "_Son işlədilən proqramlar:"
-
-#: ../data/glade/file-roller.glade.h:12 ../src/dlg-extract.c:427
-msgid "_All files"
-msgstr "_Bütün fayllar"
-
-#: ../data/glade/file-roller.glade.h:13
-msgid "_Application:"
-msgstr "_Proqram:"
-
-#: ../data/glade/file-roller.glade.h:14
-msgid "_Archive:"
-msgstr "_Arxiv:"
-
-#: ../data/glade/file-roller.glade.h:15 ../src/dlg-extract.c:413
-msgid "_Files:"
-msgstr "_Fayllar:"
-
-#: ../data/glade/file-roller.glade.h:16 ../src/dlg-extract.c:475
-msgid "_Password:"
-msgstr "Ş_ifrə:"
-
-#: ../data/glade/file-roller.glade.h:17 ../src/dlg-extract.c:434
-msgid "_Selected files"
-msgstr "_Seçili fayllar:"
-
-#: ../data/glade/file-roller.glade.h:18 ../src/dlg-extract.c:424
-msgid "example: *.txt; *.doc"
-msgstr "nümunə: *.txt; *.doc"
-
-#: ../data/glade/file-roller-extract.glade.h:1 ../src/window.c:5409
-msgid "Destination folder"
-msgstr "Hədəf qovluq"
-
-#: ../data/glade/file-roller-extract.glade.h:2 ../src/ui.h:86
-msgid "Extract"
-msgstr "Aç"
-
-#: ../data/glade/file-roller-extract.glade.h:3
-#, fuzzy
-msgid "Extract in _folder:"
-msgstr "Açılan fayl:"
-
-#. Create the application.
-#: ../data/file-roller.desktop.in.h:1 ../src/gtk-utils.c:390 ../src/main.c:134
-#: ../src/window.c:846 ../src/window.c:1276 ../src/window.c:3319
-msgid "Archive Manager"
-msgstr "Arxiv İdarəçisi"
-
-#: ../data/file-roller.desktop.in.h:2
-msgid "Create and modify an archive"
-msgstr "Arxiv yaradın və açın"
-
-#: ../nautilus/nautilus-fileroller.c:260
-msgid "Extract the selected archive in the current position"
-msgstr ""
-
-#: ../nautilus/nautilus-fileroller.c:277
-#, fuzzy
-msgid "Extract To..."
-msgstr "_Aç..."
-
-#: ../nautilus/nautilus-fileroller.c:278
-#, fuzzy
-msgid "Extract the selected archive"
-msgstr "Arxivi aç"
-
-#: ../nautilus/nautilus-fileroller.c:298
-#, fuzzy
-msgid "Create an archive with the selected objects"
-msgstr "Bu fayllarla yeni bir arxiv yaratmaq istəyirsiniz?"
-
-#: ../src/actions.c:112
-msgid "Automatic"
-msgstr "Avtomatik"
-
-#: ../src/actions.c:117
-#, fuzzy
-msgid "Ar (.ar)"
-msgstr "Arj (.arj)"
-
-#: ../src/actions.c:129
-msgid "Arj (.arj)"
-msgstr "Arj (.arj)"
-
-#: ../src/actions.c:158
-msgid "Ear (.ear)"
-msgstr "Ear (.ear)"
-
-#: ../src/actions.c:171
-msgid "Jar (.jar)"
-msgstr "Jar (.jar)"
-
-#: ../src/actions.c:185
-msgid "Lha (.lzh)"
-msgstr "Lha (.lzh)"
-
-#: ../src/actions.c:202
-msgid "Rar (.rar)"
-msgstr "Rar (.rar)"
-
-#: ../src/actions.c:217
-msgid "Tar uncompressed (.tar)"
-msgstr "Sıxışdırılmamış Tar (.tar)"
-
-#: ../src/actions.c:226
-msgid "Tar compressed with bzip (.tar.bz)"
-msgstr "bzip ilə sıxışdırılmış tar (.tar.bz)"
-
-#: ../src/actions.c:232
-msgid "Tar compressed with bzip2 (.tar.bz2)"
-msgstr "bzip2 ilə sıxışdırılmış tar (.tar.bz2)"
-
-#: ../src/actions.c:242
-msgid "Tar compressed with gzip (.tar.gz)"
-msgstr "gzip ilə sıxışdırılmış tar (.tar.gz)"
-
-#: ../src/actions.c:252
-msgid "Tar compressed with lzop (.tar.lzo)"
-msgstr "lzop ilə sıxışdırılmış tar (.tar.lzo)"
-
-#: ../src/actions.c:260
-msgid "Tar compressed with compress (.tar.Z)"
-msgstr "compress ilə sıxışdırılmış tar (.tar.Z)"
-
-#: ../src/actions.c:291
-msgid "War (.war)"
-msgstr "War (.war)"
-
-#: ../src/actions.c:294
-msgid "Zip (.zip)"
-msgstr "Zip (.zip)"
-
-#: ../src/actions.c:302
-msgid "Zoo (.zoo)"
-msgstr "Zoo (.zoo)"
-
-#: ../src/actions.c:312
-#, fuzzy
-msgid "7-Zip (.7z)"
-msgstr "Zip (.zip)"
-
-#: ../src/actions.c:415 ../src/actions.c:435 ../src/actions.c:467
-#: ../src/actions.c:783 ../src/dlg-batch-add.c:107 ../src/dlg-batch-add.c:126
-#: ../src/dlg-batch-add.c:153 ../src/dlg-batch-add.c:175
-#: ../src/dlg-batch-add.c:226 ../src/dlg-batch-add.c:271 ../src/window.c:4112
-msgid "Could not create the archive"
-msgstr "Arxiv yaradıla bilmədi."
-
-#: ../src/actions.c:416 ../src/actions.c:741 ../src/dlg-batch-add.c:108
-#: ../src/dlg-batch-add.c:272
-msgid "You have to specify an archive name."
-msgstr "Bir arxiv adı verməlisiniz."
-
-#: ../src/actions.c:436 ../src/actions.c:761
-msgid "You don't have permission to create an archive in this folder"
-msgstr "Bu qovluda arxiv yaratmaq üçün səlahiyyətləriniz yoxdur"
-
-#: ../src/actions.c:468 ../src/actions.c:784 ../src/dlg-batch-add.c:154
-#: ../src/fr-archive.c:719 ../src/window.c:4113 ../src/window.c:4269
-msgid "Archive type not supported."
-msgstr "Arxiv növü dəstəklənmir."
-
-#: ../src/actions.c:481 ../src/actions.c:797
-msgid "The archive already exists.  Do you want to overwrite it?"
-msgstr "Arxiv onsuzda mövcuddur. Üstünə qeyd etmək istəyirsiniz?"
-
-#: ../src/actions.c:484 ../src/actions.c:800
-msgid "Overwrite"
-msgstr "Üstünə yaz"
-
-#: ../src/actions.c:501 ../src/actions.c:817
-msgid "Could not delete the old archive."
-msgstr "Köhnə arxiv silinə bilmədi."
-
-#: ../src/actions.c:530
-msgid "New"
-msgstr "Yeni"
-
-#: ../src/actions.c:567 ../src/actions.c:674 ../src/actions.c:859
-msgid "All archives"
-msgstr "Bütün arxivlər"
-
-#: ../src/actions.c:574 ../src/actions.c:681 ../src/actions.c:866
-msgid "All files"
-msgstr "Bütün fayllar"
-
-#: ../src/actions.c:584 ../src/actions.c:874
-msgid "Archive type:"
-msgstr "Arxiv növü:"
-
-#: ../src/actions.c:662 ../src/window.c:3707
-msgid "Open"
-msgstr "Aç"
-
-#: ../src/actions.c:740 ../src/actions.c:760
-msgid "Could not save the archive"
-msgstr "Arxiv qeyd edilə bilmədi"
-
-#: ../src/actions.c:847
-msgid "Save"
-msgstr "Qeyd Et"
-
-#: ../src/actions.c:1108 ../src/window.c:4961
-msgid "Last Output"
-msgstr "Son Çıxış"
-
-#: ../src/actions.c:1128 ../src/dlg-extract.c:100
-msgid "Could not display help"
-msgstr "Yardım göstərilə bilmədi"
-
-#: ../src/actions.c:1160
-#, fuzzy
-msgid "translator-credits"
-msgstr ""
-"Vasif İsmailoğlu <linuxaz@azerimail.net>\n"
-"Mətin Əmirov <metin@karegen.com>\n"
-"\n"
-"Tərcümə işləri üzrə yazışma siyahısı ünvanımız:\n"
-"<translation-team-az@lists.sourceforge.net>"
-
-#: ../src/actions.c:1170
+#: data/org.gnome.FileRoller.appdata.xml.in:9
 msgid "File Roller"
 msgstr "File Roller"
 
-#: ../src/actions.c:1173
-msgid "An archive manager for GNOME."
-msgstr "GNOME üçün arxiv idarəçisi."
+#: data/org.gnome.FileRoller.appdata.xml.in:10
+msgid "Open, modify and create compressed archive files"
+msgstr "Sıxılmış arxiv fayllarını açın, dəyişin və yaradın"
 
-#: ../src/dlg-add-files.c:85 ../src/dlg-add-files.c:147
-#: ../src/dlg-add-folder.c:118 ../src/dlg-add-folder.c:247
-#, c-format
-msgid "You don't have the right permissions to read files from folder \"%s\""
-msgstr "\"%s\" qovluğundan faylları oxumaq üçün səlahiyyətləriniz yoxdur."
+#: data/org.gnome.FileRoller.appdata.xml.in:12
+msgid "Archive Manager (also known as File Roller) is the default GNOME application for opening, creating, and modifying archive and compressed archive files."
+msgstr "Arxiv meneceri (File Roller kimi də tanınır) arxiv və sıxılmış arxiv fayllarını açmaq, yaratmaq və dəyişmək üçün standart GNOME tətbiqidir."
 
-#: ../src/dlg-add-files.c:91 ../src/dlg-add-files.c:153
-#: ../src/dlg-add-folder.c:124 ../src/dlg-add-folder.c:253
-#: ../src/window.c:2071 ../src/window.c:2109
+#: data/org.gnome.FileRoller.appdata.xml.in:16
+msgid "Archive Manager supports a wide range of different archive files, including:"
+msgstr "Arxiv meneceri çoxlu müxtəlif arxiv fayllarını dəstəkləyir, o cümlədən:"
+
+#: data/org.gnome.FileRoller.appdata.xml.in:20
+msgid "gzip archives (.tar.gz, .tgz)"
+msgstr "gzip arxivləri (.tar.gz, .tgz)"
+
+#: data/org.gnome.FileRoller.appdata.xml.in:21
+msgid "bzip archives (.tar.bz, .tbz)"
+msgstr "bzip arxivləri (.tar.bz, .tbz)"
+
+#: data/org.gnome.FileRoller.appdata.xml.in:22
+msgid "zip archives (.zip)"
+msgstr "zip arxivləri (.zip)"
+
+#: data/org.gnome.FileRoller.appdata.xml.in:23
+msgid "xz archives (.tar.xz)"
+msgstr "xz arxivləri (.tar.xz)"
+
+#: data/org.gnome.FileRoller.desktop.in.in:2 src/fr-application.c:479 src/fr-window.c:2002 src/fr-window.c:5564
+msgid "Archive Manager"
+msgstr "Arxiv idarəçisi"
+
+#: data/org.gnome.FileRoller.desktop.in.in:3
+msgid "Create and modify an archive"
+msgstr "Arxiv yaradın və dəyişin"
+
+#. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
+#: data/org.gnome.FileRoller.desktop.in.in:5
+msgid "zip;tar;extract;unpack;"
+msgstr "zip;tar;extract;unpack;arxiv;çıxar;"
+
+#: data/org.gnome.FileRoller.gschema.xml:58
+msgid "How to sort files"
+msgstr "Faylların necə sıralanacağı"
+
+#: data/org.gnome.FileRoller.gschema.xml:59
+msgid "What criteria must be used to arrange files. Possible values: name, size, type, time, path."
+msgstr "Faylları sıralamaq üçün hansı meyarın istifadə ediləcəyi. Mümkün dəyərlər: name, size, type, time, path."
+
+#: data/org.gnome.FileRoller.gschema.xml:63
+msgid "Sort type"
+msgstr "Sıralama növü"
+
+#: data/org.gnome.FileRoller.gschema.xml:64
+msgid "Whether to sort in ascending or descending direction. Possible values: ascending, descending."
+msgstr "Artan və ya azalan istiqamətdə sıralama. Mümkün dəyərlər: ascending, descending."
+
+#: data/org.gnome.FileRoller.gschema.xml:68
+msgid "List Mode"
+msgstr "Siyahı rejimi"
+
+#: data/org.gnome.FileRoller.gschema.xml:69
+msgid "Use “all-files” to view all the files in the archive in a single list, use “as-folder” to navigate the archive as a folder."
+msgstr "Arxivdəki bütün faylları bir siyahıda görmək üçün “all-files”, arxivdə qovluq kimi hərəkət etmək üçün “as-folder” işlədin."
+
+#: data/org.gnome.FileRoller.gschema.xml:73
+msgid "Display type"
+msgstr "Növü göstər"
+
+#: data/org.gnome.FileRoller.gschema.xml:74
+msgid "Display the type column in the main window."
+msgstr "Əsas pəncərədə növ sütununu göstər."
+
+#: data/org.gnome.FileRoller.gschema.xml:78
+msgid "Display size"
+msgstr "Ölçünü göstər"
+
+#: data/org.gnome.FileRoller.gschema.xml:79
+msgid "Display the size column in the main window."
+msgstr "Əsas pəncərədə ölçü sütununu göstər."
+
+#: data/org.gnome.FileRoller.gschema.xml:83
+msgid "Display time"
+msgstr "Vaxtı göstər"
+
+#: data/org.gnome.FileRoller.gschema.xml:84
+msgid "Display the time column in the main window."
+msgstr "Əsas pəncərədə vaxt sütununu göstər."
+
+#: data/org.gnome.FileRoller.gschema.xml:88
+msgid "Display path"
+msgstr "Yolu göstər"
+
+#: data/org.gnome.FileRoller.gschema.xml:89
+msgid "Display the path column in the main window."
+msgstr "Əsas pəncərədə yol sütununu göstər."
+
+#: data/org.gnome.FileRoller.gschema.xml:93
+msgid "Name column width"
+msgstr "Ad sütununun eni"
+
+#: data/org.gnome.FileRoller.gschema.xml:94
+msgid "The default width of the name column in the file list."
+msgstr "Fayl siyahısında ad sütununun standart eni."
+
+#: data/org.gnome.FileRoller.gschema.xml:110
+msgid "View the sidebar"
+msgstr "Yan panelə bax"
+
+#: data/org.gnome.FileRoller.gschema.xml:111
+msgid "Whether to display the sidebar."
+msgstr "Yan panelin göstərilib-göstərilməməsi."
+
+#: data/org.gnome.FileRoller.gschema.xml:130
+msgid "Editors"
+msgstr "Redaktorlar"
+
+#: data/org.gnome.FileRoller.gschema.xml:131
+msgid "List of applications entered in the “Open File” dialog and not associated with the file type."
+msgstr "“Faylı aç” dialoqunda daxil edilmiş və fayl növü ilə əlaqələndirilməmiş tətbiqlərin siyahısı."
+
+#: data/org.gnome.FileRoller.gschema.xml:135
+msgid "Compression level"
+msgstr "Sıxma səviyyəsi"
+
+#: data/org.gnome.FileRoller.gschema.xml:136
+msgid "Compression level used when adding files to an archive. Possible values: very-fast, fast, normal, maximum."
+msgstr "Arxivə fayl əlavə edərkən istifadə edilən sıxma səviyyəsi. Mümkün dəyərlər: very-fast, fast, normal, maximum."
+
+#: data/org.gnome.FileRoller.gschema.xml:140 data/org.gnome.FileRoller.gschema.xml:172
+msgid "Encrypt the archive header"
+msgstr "Arxivin başlığını şifrələ"
+
+#: data/org.gnome.FileRoller.gschema.xml:141 data/org.gnome.FileRoller.gschema.xml:173
+msgid "Whether to encrypt the archive header. If the header is encrypted the password will be required to list the archive content as well."
+msgstr "Arxivin başlığının şifrələnib-şifrələnməməsi. Başlıq şifrələnibsə, arxivin məzmununu sadalamaq üçün də şifrə tələb olunacaq."
+
+#: data/org.gnome.FileRoller.gschema.xml:155
+msgid "Do not overwrite newer files"
+msgstr "Daha yeni faylların üzərinə yazma"
+
+#: data/org.gnome.FileRoller.gschema.xml:159
+msgid "Recreate the folders stored in the archive"
+msgstr "Arxivdə saxlanılan qovluqları yenidən yarat"
+
+#: data/org.gnome.FileRoller.gschema.xml:177
+msgid "Show/hide the extra options"
+msgstr "Əlavə seçimləri göstər/gizlət"
+
+#: data/org.gnome.FileRoller.gschema.xml:178
+msgid "Whether to show other options. If set the extra options will be shown."
+msgstr "Digər seçimlərin göstərilib-göstərilməməsi. Təyin edildikdə əlavə seçimlər göstəriləcək."
+
+#: data/org.gnome.FileRoller.gschema.xml:182
+msgid "Default volume size"
+msgstr "Hissələrin standart ölçüsü"
+
+#: data/org.gnome.FileRoller.gschema.xml:183
+msgid "The default size for volumes."
+msgstr "Hissələrin standart ölçüsü."
+
+#: nautilus/nautilus-fileroller.c:255
+msgid "Extract Here"
+msgstr "Bura çıxar"
+
+#. Translators: the current position is the current folder
+#: nautilus/nautilus-fileroller.c:257
+msgid "Extract the selected archive to the current position"
+msgstr "Seçilmiş arxivi cari yerə çıxar"
+
+#: nautilus/nautilus-fileroller.c:274
+msgid "Extract To…"
+msgstr "Bura çıxar…"
+
+#: nautilus/nautilus-fileroller.c:275
+msgid "Extract the selected archive"
+msgstr "Seçilmiş arxivi çıxar"
+
+#: src/dlg-add.c:101
 msgid "Could not add the files to the archive"
-msgstr "Fayllar arxivə əlavə edilə bilmədi"
+msgstr "Faylları arxivə əlavə etmək mümkün olmadı"
 
-#: ../src/dlg-add-files.c:179
+#: src/dlg-add.c:102
+#, c-format
+msgid "You don’t have the right permissions to read files from folder “%s”"
+msgstr "“%s” qovluğundan fayl oxumaq üçün lazımi icazələriniz yoxdur"
+
+#: src/dlg-add.c:185
+msgctxt "Window title"
 msgid "Add Files"
-msgstr "Fayllar Əlavə Et"
+msgstr "Fayllar əlavə et"
 
-#: ../src/dlg-add-files.c:191 ../src/dlg-add-folder.c:324
-msgid "_Add only if newer"
-msgstr "_Ancaq daha yeni isə əlavə et"
+#: src/dlg-add.c:196
+msgid "_Options"
+msgstr "Seçi_mlər"
 
-#: ../src/dlg-add-folder.c:312
-msgid "Add a Folder"
-msgstr "Qovluq Əlavə Et"
+#: src/dlg-add.c:749
+msgctxt "Window title"
+msgid "Load Options"
+msgstr "Seçimləri yüklə"
 
-#: ../src/dlg-add-folder.c:325
-msgid "_Include subfolders"
-msgstr "_Alt qovluqları daxil et"
+#: src/dlg-add.c:758
+msgid "_Apply"
+msgstr "_Tətbiq et"
 
-#: ../src/dlg-add-folder.c:326
-msgid "Exclude folders that are symbolic lin_ks"
-msgstr "Simvoli_k körpü olan qovluqları daxil etmə"
+#: src/dlg-add.c:759 src/dlg-delete.c:132
+msgid "_Delete"
+msgstr "_Sil"
 
-#: ../src/dlg-add-folder.c:329 ../src/dlg-add-folder.c:334
-msgid "example: *.o; *.bak"
-msgstr "nümunə: *.o; *.bak"
-
-#: ../src/dlg-add-folder.c:330
-msgid "_Include files:"
-msgstr "Da_xil ediləcək fayllar:"
-
-#: ../src/dlg-add-folder.c:335
-msgid "E_xclude files:"
-msgstr "Da_xil edilməyəcəklər:"
-
-#: ../src/dlg-add-folder.c:338
-msgid "_Load Options"
-msgstr "Seçimləri _Yüklə"
-
-#: ../src/dlg-add-folder.c:339
-msgid "Sa_ve Options"
-msgstr "Seçimləri _Qeyd Et"
-
-#: ../src/dlg-add-folder.c:791
+#: src/dlg-add.c:843
+msgctxt "Window title"
 msgid "Save Options"
-msgstr "Seçimləri Qeyd Et"
+msgstr "Seçimləri saxla"
 
-#: ../src/dlg-add-folder.c:792
-msgid "Options Name:"
-msgstr "Seçimlərin Adı:"
+#: src/dlg-add.c:844
+msgid "_Options Name:"
+msgstr "_Seçimlərin adı:"
 
-#: ../src/dlg-batch-add.c:121 ../src/window.c:5187
+#: src/dlg-ask-password.c:122
+msgid "_OK"
+msgstr "_OK"
+
+#. Translators: %s is a filename
+#: src/dlg-ask-password.c:145
+#, c-format
+msgid "Password required for “%s”"
+msgstr "“%s” üçün şifrə tələb olunur"
+
+#: src/dlg-ask-password.c:154
+msgid "Wrong password."
+msgstr "Yanlış şifrə."
+
+#: src/dlg-batch-add.c:88 src/fr-application.c:250 src/fr-application.c:288 src/fr-application.c:610
+msgid "Compress"
+msgstr "Sıx"
+
+#: src/dlg-extract.c:91 src/fr-window.c:6907
 #, c-format
 msgid ""
-"The name \"%s\" is not valid because it cannot contain the characters: %s\n"
-"\n"
-"%s"
-msgstr ""
-"\"%s\" adı hökmlü deyil, ona görə ki bu hərfləri daxil edə bilməz: %s\n"
-"\n"
-"%s"
-
-#: ../src/dlg-batch-add.c:121 ../src/window.c:5179 ../src/window.c:5183
-#: ../src/window.c:5187 ../src/window.c:5244 ../src/window.c:5246
-msgid "Please use a different name."
-msgstr "Xahiş edirik, başqa ad seçin."
-
-#: ../src/dlg-batch-add.c:176
-#, fuzzy
-msgid ""
-"You don't have the right permissions to create an archive in the destination "
-"folder."
-msgstr "Bu qovluda arxiv yaratmaq üçün səlahiyyətləriniz yoxdur"
-
-#: ../src/dlg-batch-add.c:195 ../src/dlg-extract.c:160 ../src/window.c:4510
-#, fuzzy, c-format
-msgid ""
-"Destination folder \"%s\" does not exist.\n"
+"Destination folder “%s” does not exist.\n"
 "\n"
 "Do you want to create it?"
-msgstr "Hədəf qovluq mövcud deyil. Yaratmaq istəyirsiniz?"
+msgstr ""
+"“%s” təyinat qovluğu mövcud deyil.\n"
+"\n"
+"Onu yaratmaq istəyirsiniz?"
 
-#: ../src/dlg-batch-add.c:204 ../src/dlg-extract.c:169 ../src/window.c:4519
+#: src/dlg-extract.c:98 src/fr-window.c:6915
 msgid "Create _Folder"
-msgstr "_Qovluq Yarat"
+msgstr "_Qovluq yarat"
 
-#: ../src/dlg-batch-add.c:222 ../src/dlg-extract.c:188 ../src/window.c:4538
+#: src/dlg-extract.c:138 src/dlg-extract.c:170 src/dlg-extract.c:199 src/fr-window.c:4437 src/fr-window.c:6832 src/fr-window.c:6837 src/fr-window.c:6936 src/fr-window.c:6955 src/fr-window.c:6960
+msgid "Extraction not performed"
+msgstr "Çıxarma yerinə yetirilmədi"
+
+#: src/dlg-extract.c:139 src/fr-window.c:6932
 #, c-format
 msgid "Could not create the destination folder: %s."
-msgstr "Hədəf qovluq yaradıla bilmədi: %s."
+msgstr "Təyinat qovluğunu yaratmaq mümkün olmadı: %s."
 
-#: ../src/dlg-batch-add.c:246
-msgid "Archive not created"
-msgstr "Arxiv yaradılmadı"
+#: src/dlg-extract.c:200 src/fr-window.c:4668 src/fr-window.c:4771
+#, c-format
+msgid "You don’t have the right permissions to extract archives in the folder “%s”"
+msgstr "“%s” qovluğuna arxiv çıxarmaq üçün lazımi icazələriniz yoxdur"
 
-#: ../src/dlg-batch-add.c:297
-#, fuzzy
-msgid "The archive is already present.  Do you want to overwrite it?"
-msgstr "Arxiv onsuzda mövcuddur. Üstünə qeyd etmək istəyirsiniz?"
+#: src/dlg-extract.c:319
+msgctxt "Window title"
+msgid "Extract"
+msgstr "Çıxar"
 
-#: ../src/dlg-batch-add.c:300
-#, fuzzy
-msgid "_Overwrite"
-msgstr "Üstünə yaz"
+#: src/dlg-open-with.c:57 src/fr-window.c:4227 src/fr-window.c:9034 src/fr-window.c:9069 src/fr-window.c:9315 src/fr-window.c:9388
+msgid "Could not perform the operation"
+msgstr "Əməliyyatı yerinə yetirmək mümkün olmadı"
 
-#: ../src/dlg-extract.c:192 ../src/dlg-extract.c:212 ../src/dlg-extract.c:240
-#: ../src/window.c:4542 ../src/window.c:4562
-msgid "Extraction not performed"
-msgstr "Açma əməliyyatı bacarılmadı"
+#: src/dlg-package-installer.c:111 src/dlg-package-installer.c:223
+msgid "There was an internal error trying to search for applications:"
+msgstr "Tətbiqlər axtarılarkən daxili xəta baş verdi:"
 
-#: ../src/dlg-extract.c:235
+#: src/dlg-package-installer.c:292 src/dlg-package-installer.c:301 src/dlg-package-installer.c:330 src/fr-archive.c:756 src/fr-window.c:4100 src/fr-window.c:7663 src/fr-window.c:8025 src/fr-window.c:9611
+msgid "Archive type not supported."
+msgstr "Arxiv növü dəstəklənmir."
+
+#: src/dlg-package-installer.c:313
 #, c-format
 msgid ""
-"You don't have the right permissions to extract archives in the folder \"%s\""
+"There is no command installed for %s files.\n"
+"Do you want to search for a command to open this file?"
 msgstr ""
-"Arxivi \"%s\" qovluğuna açmaq üçün düzgün yazma səlahiyyətləriniz yoxdur"
+"%s faylları üçün quraşdırılmış əmr yoxdur.\n"
+"Bu faylı açmaq üçün əmr axtarmaq istəyirsiniz?"
 
-#: ../src/dlg-extract.c:396
-msgid "Files"
-msgstr "Fayllar"
+#: src/dlg-package-installer.c:317
+msgid "Could not open this file type"
+msgstr "Bu fayl növünü açmaq mümkün olmadı"
 
-#: ../src/dlg-extract.c:404 ../src/dlg-extract.c:454
-msgid "    "
-msgstr "    "
+#: src/dlg-package-installer.c:320
+msgid "_Search Command"
+msgstr "Əmr _axtar"
 
-#: ../src/dlg-extract.c:445
-msgid "Actions"
-msgstr "Gedişatlar"
+#: src/dlg-password.c:106
+#, c-format
+msgid "Enter a password for “%s”"
+msgstr "“%s” üçün şifrə daxil edin"
 
-#: ../src/dlg-extract.c:461
-msgid "R_e-create folders"
-msgstr "Qovluqları y_enidən yarat"
-
-#: ../src/dlg-extract.c:465
-msgid "Over_write existing files"
-msgstr "Mövcud faylların _üstünə yaz"
-
-#: ../src/dlg-extract.c:469
-msgid "Do not e_xtract older files"
-msgstr "Köhnə faylları _açma"
-
-#: ../src/dlg-extract.c:484
-msgid "_Open destination folder after extraction"
-msgstr "Arxivi açdıqdan sonra hədəf qovluğu _aç"
-
-#: ../src/dlg-prop.c:102
-msgid "Path:"
-msgstr "Cığır:"
-
-#: ../src/dlg-prop.c:115
-msgid "Name:"
-msgstr "Ad:"
-
-#: ../src/dlg-prop.c:121
+#: src/dlg-prop.c:104
 #, c-format
 msgid "%s Properties"
 msgstr "%s Xassələri"
 
-#: ../src/dlg-prop.c:130
-msgid "Modified on:"
-msgstr "Təkmilləşdirmə tarixi:"
-
-#: ../src/dlg-prop.c:136 ../src/window.c:426
+#: src/dlg-prop.c:122 src/fr-window.c:1604 src/fr-window.c:1632
 msgid "%d %B %Y, %H:%M"
 msgstr "%d %B %Y, %H:%M"
 
-#: ../src/dlg-prop.c:144
-msgid "Archive size:"
-msgstr "Arxiv böyüklüyü:"
+#: src/dlg-update.c:172
+#, c-format
+msgid "Update the file “%s” in the archive “%s”?"
+msgstr "“%2$s” arxivindəki “%1$s” faylı yenilənsin?"
 
-#: ../src/dlg-prop.c:155
-msgid "Content size:"
-msgstr "Məzmun böyüklüyü:"
+#. secondary text
+#: src/dlg-update.c:184 src/dlg-update.c:210
+#, c-format
+msgid "The file has been modified with an external application. If you don’t update the file in the archive, all of your changes will be lost."
+msgid_plural "%d files have been modified with an external application. If you don’t update the files in the archive, all of your changes will be lost."
+msgstr[0] "Fayl xarici tətbiqlə dəyişdirilib. Faylı arxivdə yeniləməsəniz, bütün dəyişiklikləriniz itəcək."
+msgstr[1] "%d fayl xarici tətbiqlə dəyişdirilib. Faylları arxivdə yeniləməsəniz, bütün dəyişiklikləriniz itəcək."
 
-#: ../src/dlg-prop.c:174
-msgid "Compression ratio:"
-msgstr "Sıxışdırma səviyyəsi:"
+#: src/dlg-update.c:200
+#, c-format
+msgid "Update the files in the archive “%s”?"
+msgstr "“%s” arxivindəki fayllar yenilənsin?"
 
-#: ../src/dlg-prop.c:189
-msgid "Number of files:"
-msgstr "Fayl ədədi:"
+#: src/dlg-update.c:315 src/dlg-update.c:328
+msgid "_Update"
+msgstr "_Yenilə"
 
-#: ../src/file-data.c:28
-msgid "Unknown type"
-msgstr "Namə'lum növ"
+#: src/dlg-update.c:319
+msgid "Update Files"
+msgstr "Faylları yenilə"
 
-#: ../src/file-data.c:29
-msgid "Symbolic link"
-msgstr "Simvolik körpü"
+#: src/fr-application-menu.c:130
+msgid "Copyright © 2001–2014 Free Software Foundation, Inc."
+msgstr "Müəllif hüququ © 2001–2014 Free Software Foundation, Inc."
 
-#: ../src/fr-archive.c:694
-msgid "The file does not exist."
-msgstr "Fayl mövcud deyil."
+#: src/fr-application-menu.c:131
+msgid "An archive manager for GNOME."
+msgstr "GNOME üçün arxiv idarəçisi."
 
-#: ../src/fr-command-tar.c:281
-msgid "Adding file: "
-msgstr "Əlavə edilən fayl:"
+#: src/fr-application-menu.c:134
+msgid "translator-credits"
+msgstr "Ramal Rahimov <jhonaluman@gmail.com>, 2026"
 
-#: ../src/fr-command-tar.c:327
-msgid "Removing file: "
-msgstr "Silinən fayl:"
-
-#: ../src/fr-command-tar.c:336 ../src/window.c:1377
-msgid "Deleting files from archive"
-msgstr "Fayllar arxivdən silinir"
-
-#: ../src/fr-command-tar.c:369
-msgid "Extracting file: "
-msgstr "Açılan fayl:"
-
-#: ../src/fr-command-tar.c:414
-msgid "Recompressing archive"
-msgstr "Arxiv yenidən sıxışdırılır"
-
-#: ../src/fr-command-tar.c:548
-msgid "Decompressing archive"
-msgstr "Arxiv açılır"
-
-#: ../src/fr-stock.c:44
-msgid "_Add"
-msgstr "Ə_lavə Et"
-
-#: ../src/fr-stock.c:45
-msgid "_Extract"
-msgstr "_Aç"
-
-#: ../src/fr-stock.c:46 ../src/ui.h:36 ../src/ui.h:154
-msgid "_View"
-msgstr "_Görünüş"
-
-#. Button
-#: ../src/gtk-utils.c:421
-msgid "Command _Line Output"
-msgstr "Əmr _Sətiri Çıxışı"
-
-#: ../src/main.c:69
+#: src/fr-application.c:59
 msgid "Add files to the specified archive and quit the program"
-msgstr "Faylları müəyyən edilən arxivə əlavə et və proqramdan çıx"
+msgstr "Faylları göstərilən arxivə əlavə et və proqramdan çıx"
 
-#: ../src/main.c:70
+#: src/fr-application.c:60
 msgid "ARCHIVE"
 msgstr "ARXİV"
 
-#: ../src/main.c:73
+#: src/fr-application.c:63
 msgid "Add files asking the name of the archive and quit the program"
-msgstr ""
-"Faylları əlavə ediləcək arxivin adını soruşaraq arxivə əlavə et və "
-"proqramdan çıx"
+msgstr "Arxivin adını soruşaraq faylları əlavə et və proqramdan çıx"
 
-#: ../src/main.c:77
+#: src/fr-application.c:67
 msgid "Extract archives to the specified folder and quit the program"
-msgstr "Arxivi müəyyən edilən cərgəyə aç və proqramdan çıx"
+msgstr "Arxivləri göstərilən qovluğa çıxar və proqramdan çıx"
 
-#: ../src/main.c:78 ../src/main.c:90
+#: src/fr-application.c:68 src/fr-application.c:80
 msgid "FOLDER"
 msgstr "QOVLUQ"
 
-#: ../src/main.c:81
+#: src/fr-application.c:71
 msgid "Extract archives asking the destination folder and quit the program"
-msgstr ""
-"Faylları açacaq cərgənin adını soruşaraq arxivədən aç et və proqramdan çıx"
+msgstr "Təyinat qovluğunu soruşaraq arxivləri çıxar və proqramdan çıx"
 
-#: ../src/main.c:85
-#, fuzzy
-msgid ""
-"Extract archives using the archive name as destination folder and quit the "
-"program"
-msgstr ""
-"Faylları açacaq cərgənin adını soruşaraq arxivədən aç et və proqramdan çıx"
+#: src/fr-application.c:75
+msgid "Extract the contents of the archives in the archive folder and quit the program"
+msgstr "Arxivlərin məzmununu arxiv qovluğuna çıxar və proqramdan çıx"
 
-#: ../src/main.c:89
-msgid "Default folder to use for the '--add' and '--extract' commands"
-msgstr "'--add' və '--extract' əmrləri ilə istifadə ediləcək ön qurğulu qovluq"
+#: src/fr-application.c:79
+msgid "Default folder to use for the “--add” and “--extract” commands"
+msgstr "“--add” və “--extract” əmrləri üçün standart qovluq"
 
-#: ../src/main.c:93
+#: src/fr-application.c:83
 msgid "Create destination folder without asking confirmation"
-msgstr "Təsdiqləmədən hədəf qovluğu yarat"
+msgstr "Təsdiq soruşmadan təyinat qovluğunu yarat"
 
-#: ../src/ui.h:34
-msgid "_Archive"
-msgstr "_Arxiv"
+#: src/fr-application.c:87
+msgid "Use the notification system to notify the operation completion"
+msgstr "Əməliyyatın bitdiyini bildiriş sistemi ilə xəbər ver"
 
-#: ../src/ui.h:35
-msgid "_Edit"
-msgstr "_Düzəlt"
+#: src/fr-application.c:90
+msgid "Start as a service"
+msgstr "Xidmət kimi başlat"
 
-#: ../src/ui.h:37
-msgid "_Help"
-msgstr "_Yardım"
+#: src/fr-application.c:93
+msgid "Show version"
+msgstr "Versiyanı göstər"
 
-#: ../src/ui.h:38
-msgid "_Arrange Files"
-msgstr "Faylları _Nizama Sal"
+#: src/fr-application.c:324 src/fr-application.c:350 src/fr-application.c:633
+msgctxt "Window title"
+msgid "Extract archive"
+msgstr "Arxivi çıxar"
 
-#: ../src/ui.h:39
-msgid "Open R_ecent"
-msgstr "_Son Açılanlar"
+#: src/fr-application.c:513
+msgid "— Create and modify an archive"
+msgstr "— Arxiv yarat və dəyiş"
 
-#: ../src/ui.h:43
-msgid "Information about the program"
-msgstr "Proqram haqqında mə'lumat"
+#: src/fr-archive.c:1866
+msgid "You don’t have the right permissions."
+msgstr "Lazımi icazələriniz yoxdur."
 
-#: ../src/ui.h:46
-msgid "_Add Files..."
-msgstr "Fayllar Ə_lavə Et..."
+#: src/fr-archive.c:1866
+msgid "This archive type cannot be modified"
+msgstr "Bu arxiv növünü dəyişmək olmaz"
 
-#: ../src/ui.h:47 ../src/ui.h:51
-msgid "Add files to the archive"
-msgstr "Faylları arxivə əlavə et"
+#: src/fr-archive.c:1880 src/fr-new-archive-dialog.c:479
+msgid "You can’t add an archive to itself."
+msgstr "Arxivi özünə əlavə etmək olmaz."
 
-#: ../src/ui.h:50
-msgid "Add"
-msgstr "Əlavə Et"
+#. Translators: %s is a filename.
+#: src/fr-command-7z.c:296 src/fr-command-rar.c:495 src/fr-command-tar.c:325
+#, c-format
+msgid "Adding “%s”"
+msgstr "“%s” əlavə edilir"
 
-#: ../src/ui.h:54
-msgid "Add a _Folder..."
-msgstr "_Qovluq Əlavə Et..."
+#. Translators: %s is a filename.
+#: src/fr-command-7z.c:449 src/fr-command-rar.c:627 src/fr-command-tar.c:446
+#, c-format
+msgid "Extracting “%s”"
+msgstr "“%s” çıxarılır"
 
-#: ../src/ui.h:55
-msgid "Add a folder to the archive"
-msgstr "Arxivə qovluq əlavə et"
+#. Translators: %s is a filename.
+#: src/fr-command-rar.c:576 src/fr-command-tar.c:391
+#, c-format
+msgid "Removing “%s”"
+msgstr "“%s” silinir"
 
-#: ../src/ui.h:59
-msgid "Close the current archive"
-msgstr "Hazırki arxivi bağla"
+#: src/fr-command-rar.c:749
+#, c-format
+msgid "Could not find the volume: %s"
+msgstr "Hissəni tapmaq mümkün olmadı: %s"
 
-#: ../src/ui.h:63
-msgid "Display the File Roller Manual"
-msgstr "Fİle Roller Yardımını Göstər"
+#: src/fr-command-tar.c:401
+msgid "Deleting files from archive"
+msgstr "Fayllar arxivdən silinir"
 
-#: ../src/ui.h:67
-msgid "Copy the selection"
-msgstr "Seçkini köçür"
+#: src/fr-command-tar.c:506
+msgid "Recompressing archive"
+msgstr "Arxiv yenidən sıxılır"
 
-#: ../src/ui.h:71
-msgid "Cut the selection"
-msgstr "Seçkini kəs"
+#: src/fr-command-tar.c:825
+msgid "Decompressing archive"
+msgstr "Arxiv açılır"
 
-#: ../src/ui.h:75
-msgid "Delete the selection from the archive"
-msgstr "Seçkini arxivdən sil"
+#: src/fr-command.c:604
+#, c-format
+msgid "Archive not found"
+msgstr "Arxiv tapılmadı"
 
-#: ../src/ui.h:78
-msgid "Dese_lect All"
-msgstr "S_eçkini Ləğv Et"
+#: src/fr-file-selector-dialog.c:813 src/fr-file-selector-dialog.c:858
+msgid "Could not load the location"
+msgstr "Yeri yükləmək mümkün olmadı"
 
-#: ../src/ui.h:79
-msgid "Deselect all files"
-msgstr "Heç bir faylı seçmə"
+#: src/fr-new-archive-dialog.c:353 src/fr-new-archive-dialog.c:372 src/fr-new-archive-dialog.c:388 src/fr-new-archive-dialog.c:437 src/fr-new-archive-dialog.c:455 src/fr-new-archive-dialog.c:477 src/fr-window.c:3036
+msgid "Could not create the archive"
+msgstr "Arxivi yaratmaq mümkün olmadı"
 
-#: ../src/ui.h:82
-msgid "_Extract..."
-msgstr "_Aç..."
+#: src/fr-new-archive-dialog.c:355 src/fr-new-archive-dialog.c:374
+msgid "You have to specify an archive name."
+msgstr "Arxivin adını göstərməlisiniz."
 
-#: ../src/ui.h:83 ../src/ui.h:87
-msgid "Extract files from the archive"
-msgstr "Faylları arxivdən aç"
+#: src/fr-new-archive-dialog.c:439
+msgid "You don’t have permission to create an archive in this folder"
+msgstr "Bu qovluqda arxiv yaratmaq icazəniz yoxdur"
 
-#: ../src/ui.h:90
-msgid "_Last Output"
-msgstr "_Son Çıxış"
+#. Translators: the name references to a filename.  This message can appear when renaming a file.
+#: src/fr-new-archive-dialog.c:457 src/fr-window.c:8340
+msgid "New name is the same as old one, please type other name."
+msgstr "Yeni ad köhnəsi ilə eynidir, başqa ad yazın."
 
-#: ../src/ui.h:91
-msgid "View the output produced by the last executed command"
-msgstr "Son icra edilən əmrin çıxışını göstər"
+#: src/fr-new-archive-dialog.c:500
+#, c-format
+msgid "A file named “%s” already exists.  Do you want to replace it?"
+msgstr "“%s” adlı fayl artıq mövcuddur.  Onu əvəz etmək istəyirsiniz?"
 
-#: ../src/ui.h:95
-msgid "Create a new archive"
-msgstr "Yeni arxiv yarat"
+#: src/fr-new-archive-dialog.c:501
+#, c-format
+msgid "The file already exists in “%s”.  Replacing it will overwrite its contents."
+msgstr "Fayl “%s” daxilində artıq mövcuddur.  Əvəz edilsə, məzmununun üzərinə yazılacaq."
 
-#: ../src/ui.h:99 ../src/ui.h:103 ../src/window.c:3704 ../src/window.c:3707
-msgid "Open archive"
-msgstr "Arxivi aç"
+#: src/fr-new-archive-dialog.c:507 src/fr-window.c:6751
+msgid "_Replace"
+msgstr "_Əvəz et"
 
-#: ../src/ui.h:106
-msgid "Open Fi_les..."
-msgstr "Fay_lları Aç..."
+#: src/fr-new-archive-dialog.c:522
+msgid "Could not delete the old archive."
+msgstr "Köhnə arxivi silmək mümkün olmadı."
 
-#: ../src/ui.h:107
-msgid "Open selected files with an application"
-msgstr "Seçili faylları bir proqram tə'minatını ilə aç"
+#: src/fr-window-actions-callbacks.c:314
+msgctxt "Window title"
+msgid "Open"
+msgstr "Aç"
 
-#: ../src/ui.h:110
-msgid "Pass_word..."
-msgstr "Şif_rə..."
+#: src/fr-window-actions-callbacks.c:327
+msgid "All archives"
+msgstr "Bütün arxivlər"
 
-#: ../src/ui.h:111
-msgid "Specify a password for this archive"
-msgstr "Bu arxiv üçün şifrə seç"
+#: src/fr-window-actions-callbacks.c:334
+msgid "All files"
+msgstr "Bütün fayllar"
 
-#: ../src/ui.h:115
-msgid "Paste the clipboard"
-msgstr "Ara yaddaşı yapışdır"
+#: src/fr-window.c:1193
+msgid "Operation completed"
+msgstr "Əməliyyat bitdi"
 
-#: ../src/ui.h:119
-msgid "Show archive properties"
-msgstr "Arxivin xxassələrini göstər"
-
-#: ../src/ui.h:123
-msgid "Quit the application"
-msgstr "Proqramdan çıx"
-
-#: ../src/ui.h:127
-msgid "Reload current archive"
-msgstr "Hazırki arxivi yenidən yüklə"
-
-#: ../src/ui.h:130
-msgid "_Rename..."
-msgstr "_Yenidən Adlandır..."
-
-#: ../src/ui.h:131
-msgid "Rename the selection"
-msgstr "Seçkini yenidən adlandır"
-
-#: ../src/ui.h:135
-msgid "Save the current archive with a different name"
-msgstr "Hazırkı arxivi başqa adla qeyd et"
-
-#: ../src/ui.h:138
-msgid "Select _All"
-msgstr "_Hamısını Seç"
-
-#: ../src/ui.h:139
-msgid "Select all files"
-msgstr "Bütün faylları seç"
-
-#: ../src/ui.h:143
-msgid "Stop current operation"
-msgstr "Hazırkı əməliyyatı dayandır"
-
-#: ../src/ui.h:146
-msgid "_Test Integrity"
-msgstr "_Arxiv Xətalarını Yoxla"
-
-#: ../src/ui.h:147
-msgid "Test whether the archive contains errors"
-msgstr "Arxivin xətalarını yoxla"
-
-#: ../src/ui.h:150
-msgid "_View File"
-msgstr "_Faylı göstər"
-
-#: ../src/ui.h:151 ../src/ui.h:155
-msgid "View the selected file"
-msgstr "Seçili faylı göstər"
-
-#: ../src/ui.h:163
-msgid "_Toolbar"
-msgstr "_Vasitə Çubuğu"
-
-#: ../src/ui.h:164
-msgid "View the main toolbar"
-msgstr "Əsas ləvazimat çubuğunu göstər"
-
-#: ../src/ui.h:168
-msgid "Stat_usbar"
-msgstr "Vəziyyət ç_ubuğu"
-
-#: ../src/ui.h:169
-msgid "View the statusbar"
-msgstr "Vəziyyət çubuğunu göstər"
-
-#: ../src/ui.h:173
-msgid "_Reversed Order"
-msgstr "_Tərs Sıra"
-
-#: ../src/ui.h:174
-msgid "Reverse the list order"
-msgstr "Siyahı sırasını tərs çevir"
-
-#: ../src/ui.h:183
-msgid "View All _Files"
-msgstr "_Bütün Faylları Göstər"
-
-#: ../src/ui.h:186
-msgid "View as a F_older"
-msgstr "Q_ovluq olaraq göstər"
-
-#: ../src/ui.h:194
-msgid "by _Name"
-msgstr "_Ada Görə"
-
-#: ../src/ui.h:195
-msgid "Sort file list by name"
-msgstr "Fayl siyahısını fayl adına görə sırala "
-
-#: ../src/ui.h:197
-msgid "by _Size"
-msgstr "_Böyüklüyə görə"
-
-#: ../src/ui.h:198
-msgid "Sort file list by file size"
-msgstr "Fayl siyahısını fayl böyüklüyünə görə sırala "
-
-#: ../src/ui.h:200
-msgid "by T_ype"
-msgstr "_Növə Görə"
-
-#: ../src/ui.h:201
-msgid "Sort file list by type"
-msgstr "Fayl siyahısını növə görə sırala"
-
-#: ../src/ui.h:203
-msgid "by _Date modified"
-msgstr "_Təkmilləşdirmə tarixinə görə"
-
-#: ../src/ui.h:204
-msgid "Sort file list by modification time"
-msgstr "Fayl siyahısını təkmilləşdirmə tarixinə görə sırala"
-
-#: ../src/ui.h:206
-msgid "by _Location"
-msgstr "_Mövqeyə görə"
-
-#: ../src/ui.h:207
-msgid "Sort file list by location"
-msgstr "Fayl siyahısını yerə görə sırala"
-
-#: ../src/window.c:691
+#: src/fr-window.c:1612
 msgid "Folder"
 msgstr "Qovluq"
 
-#: ../src/window.c:854
+#: src/fr-window.c:2009
 msgid "[read only]"
-msgstr "[sırf oxunan]"
+msgstr "[yalnız oxunan]"
 
-#: ../src/window.c:948
+#: src/fr-window.c:2152
 #, c-format
-msgid "%d file (%s)"
-msgid_plural "%d files (%s)"
-msgstr[0] "%d fayl (%s)"
-msgstr[1] "%d fayl (%s)"
+msgid "Could not display the folder “%s”"
+msgstr "“%s” qovluğunu göstərmək mümkün olmadı"
 
-#: ../src/window.c:953
+#. Translators: %s is a filename
+#: src/fr-window.c:2328 src/fr-window.c:2366
 #, c-format
-msgid "%d file selected (%s)"
-msgid_plural "%d files selected (%s)"
-msgstr[0] "%d fayl seçilidir (%s)"
-msgstr[1] "%d fayl seçilidir (%s)"
+msgid "Creating “%s”"
+msgstr "“%s” yaradılır"
 
-#: ../src/window.c:1374
-msgid "Reading archive"
-msgstr "Arxiv oxunur"
+#. Translators: %s is a filename
+#: src/fr-window.c:2332
+#, c-format
+msgid "Loading “%s”"
+msgstr "“%s” yüklənir"
 
-#: ../src/window.c:1380
-msgid "Adding files to archive"
-msgstr "Fayllar arxivə əlavə olunur"
+#. Translators: %s is a filename
+#: src/fr-window.c:2336
+#, c-format
+msgid "Reading “%s”"
+msgstr "“%s” oxunur"
 
-#: ../src/window.c:1383
-msgid "Extracting files from archive"
-msgstr "Arxivdən faylları aç"
+#. Translators: %s is a filename
+#: src/fr-window.c:2340
+#, c-format
+msgid "Deleting the files from “%s”"
+msgstr "“%s” arxivindən fayllar silinir"
 
-#: ../src/window.c:1386
-msgid "Testing archive"
-msgstr "Arxiv sınanır"
+#. Translators: %s is a filename
+#: src/fr-window.c:2344
+#, c-format
+msgid "Testing “%s”"
+msgstr "“%s” yoxlanılır"
 
-#: ../src/window.c:1389
+#: src/fr-window.c:2347
 msgid "Getting the file list"
-msgstr "Faylların siyahısı alınır"
+msgstr "Fayl siyahısı alınır"
 
-#: ../src/window.c:1396
-msgid "wait please..."
-msgstr "xahiş edirik gözləyin..."
-
-#: ../src/window.c:1473
+#. Translators: %s is a filename
+#: src/fr-window.c:2351
 #, c-format
-msgid "Could not display the folder \"%s\""
-msgstr "\"%s\" qovluğu göstərilə bilmədi"
+msgid "Copying the files to add to “%s”"
+msgstr "“%s” arxivinə əlavə ediləcək fayllar kopyalanır"
 
-#: ../src/window.c:1532
-msgid ""
-"This archive is password protected.\n"
-"Please specify a password with the command: Edit->Password"
-msgstr ""
-"Bu arxiv şifrə ilə qorunub.\n"
-"Xahiş edirik Düzəlt->Şifrə menyusundan şifrəni bildirin"
+#. Translators: %s is a filename
+#: src/fr-window.c:2355
+#, c-format
+msgid "Adding the files to “%s”"
+msgstr "Fayllar “%s” arxivinə əlavə edilir"
 
-#: ../src/window.c:1534
-msgid ""
-"The specified password is not valid, please specify a new password with the "
-"command: Edit->Password"
-msgstr ""
-"Bildirilən şifrə səhvdir, xahiş edirik Düzəlt->Şifrə menyusundan yeni şifrə "
-"bildirin"
+#. Translators: %s is a filename
+#: src/fr-window.c:2359
+#, c-format
+msgid "Extracting the files from “%s”"
+msgstr "“%s” arxivindən fayllar çıxarılır"
 
-#: ../src/window.c:1539 ../src/window.c:2295 ../src/window.c:5582
-msgid "Could not perform the operation"
-msgstr "Əməliyyat aparıla bilmədi"
+#: src/fr-window.c:2362
+msgid "Copying the extracted files to the destination"
+msgstr "Çıxarılmış fayllar təyinata kopyalanır"
 
-#: ../src/window.c:1564
-msgid "An error occurred while extracting files."
-msgstr "Fayllar arxivdən açılanda xəta yarandı."
+#. Translators: %s is a filename
+#: src/fr-window.c:2371
+#, c-format
+msgid "Saving “%s”"
+msgstr "“%s” saxlanılır"
 
-#: ../src/window.c:1568
-msgid "An error occurred while loading the archive."
-msgstr "Arxiv açılanda xəta yarandı."
+#. Translators: %s is a filename
+#: src/fr-window.c:2378
+#, c-format
+msgid "Renaming the files in “%s”"
+msgstr "“%s” arxivindəki faylların adı dəyişdirilir"
 
-#: ../src/window.c:1572
-msgid "An error occurred while deleting files from the archive."
-msgstr "Fayllar arxivdən silinəndə xəta yarandı."
+#. Translators: %s is a filename
+#: src/fr-window.c:2382
+#, c-format
+msgid "Updating the files in “%s”"
+msgstr "“%s” arxivindəki fayllar yenilənir"
 
-#: ../src/window.c:1576
-msgid "An error occurred while adding files to the archive."
-msgstr "Faylları arxivə əlavə ediləndə xəta yarandı."
+#: src/fr-window.c:2679
+#, c-format
+msgid "%d file remaining"
+msgid_plural "%'d files remaining"
+msgstr[0] "%d fayl qalıb"
+msgstr[1] "%'d fayl qalıb"
 
-#: ../src/window.c:1580
-msgid "An error occurred while testing archive."
-msgstr "Arxiv sınananda xəta yarandı."
+#: src/fr-window.c:2683 src/fr-window.c:3310
+msgid "Please wait…"
+msgstr "Gözləyin…"
 
-#: ../src/window.c:1589
-msgid "Command not found."
-msgstr "Əmr tapıla bilmədi."
+#: src/fr-window.c:2801
+msgid "Extraction completed successfully"
+msgstr "Çıxarma uğurla bitdi"
 
-#: ../src/window.c:1592
+#: src/fr-window.c:2804
+msgid "_Show the Files"
+msgstr "Faylları _göstər"
+
+#. Translators: %s is a filename
+#: src/fr-window.c:2822 src/fr-window.c:6255
+#, c-format
+msgid "“%s” created successfully"
+msgstr "“%s” uğurla yaradıldı"
+
+#: src/fr-window.c:2829
+msgid "_Open the Archive"
+msgstr "Arxivi _aç"
+
+#: src/fr-window.c:2919 src/fr-window.c:3092
 msgid "Command exited abnormally."
-msgstr "Əmr qeyri adi yolla sonlandı."
+msgstr "Əmr anormal çıxdı."
 
-#: ../src/window.c:1722
+#: src/fr-window.c:3041
+msgid "An error occurred while extracting files."
+msgstr "Fayllar çıxarılarkən xəta baş verdi."
+
+#: src/fr-window.c:3047
+#, c-format
+msgid "Could not open “%s”"
+msgstr "“%s” açmaq mümkün olmadı"
+
+#: src/fr-window.c:3052
+msgid "An error occurred while loading the archive."
+msgstr "Arxiv yüklənərkən xəta baş verdi."
+
+#: src/fr-window.c:3056
+msgid "An error occurred while deleting files from the archive."
+msgstr "Fayllar arxivdən silinərkən xəta baş verdi."
+
+#: src/fr-window.c:3062
+msgid "An error occurred while adding files to the archive."
+msgstr "Fayllar arxivə əlavə edilərkən xəta baş verdi."
+
+#: src/fr-window.c:3066
+msgid "An error occurred while testing archive."
+msgstr "Arxiv yoxlanılarkən xəta baş verdi."
+
+#: src/fr-window.c:3071
+msgid "An error occurred while saving the archive."
+msgstr "Arxiv saxlanılarkən xəta baş verdi."
+
+#: src/fr-window.c:3075
+msgid "An error occurred while renaming the files."
+msgstr "Faylların adı dəyişdirilərkən xəta baş verdi."
+
+#: src/fr-window.c:3079
+msgid "An error occurred while updating the files."
+msgstr "Fayllar yenilənərkən xəta baş verdi."
+
+#: src/fr-window.c:3083
+msgid "An error occurred."
+msgstr "Xəta baş verdi."
+
+#: src/fr-window.c:3089
+msgid "Command not found."
+msgstr "Əmr tapılmadı."
+
+#: src/fr-window.c:3246
 msgid "Test Result"
-msgstr "Sınaq Nəticəsi"
+msgstr "Yoxlamanın nəticəsi"
 
-#: ../src/window.c:2072
-msgid "You don't have the right permissions."
-msgstr "Düzgün səlahiyyətləriniz yoxdur."
+#: src/fr-window.c:4252
+msgid "Do you want to add this file to the current archive or open it as a new archive?"
+msgstr "Bu faylı cari arxivə əlavə etmək, yoxsa yeni arxiv kimi açmaq istəyirsiniz?"
 
-#: ../src/window.c:2110
-msgid "You can't add an archive to itself."
-msgstr "Arxivi öz özünə əlavə edə bilməzsənəz."
-
-#: ../src/window.c:2329
-msgid ""
-"Do you want to add this file to the current archive or open it as a new "
-"archive?"
-msgstr ""
-"Bu faylı hazırkı arxivə əlavə mi etmək yoxsa onu yeni bir arxiv olaraq mı "
-"açmaq istəyirsiniz?"
-
-#: ../src/window.c:2366
+#: src/fr-window.c:4281
 msgid "Do you want to create a new archive with these files?"
-msgstr "Bu fayllarla yeni bir arxiv yaratmaq istəyirsiniz?"
+msgstr "Bu fayllarla yeni arxiv yaratmaq istəyirsiniz?"
 
-#: ../src/window.c:2369
+#: src/fr-window.c:4284
 msgid "Create _Archive"
-msgstr "_Arxiv Yarat"
+msgstr "_Arxiv yarat"
 
-#: ../src/window.c:2724
+#: src/fr-window.c:4313 src/fr-window.c:7468
+msgid "New Archive"
+msgstr "Yeni arxiv"
+
+#: src/fr-window.c:5036
+msgid "Folders"
+msgstr "Qovluqlar"
+
+#: src/fr-window.c:5075 src/ui/file-selector.ui:206
+msgctxt "File"
 msgid "Size"
-msgstr "Böyüklük"
+msgstr "Ölçü"
 
-#: ../src/window.c:2725
+#: src/fr-window.c:5076
+msgctxt "File"
 msgid "Type"
 msgstr "Növ"
 
-#: ../src/window.c:2726
-msgid "Date Modified"
-msgstr "Təkmilləşdirmə Tarixi"
+#: src/fr-window.c:5077 src/ui/file-selector.ui:222
+msgctxt "File"
+msgid "Modified"
+msgstr "Dəyişdirilib"
 
-#: ../src/window.c:2735
+#: src/fr-window.c:5078
+msgctxt "File"
+msgid "Location"
+msgstr "Yer"
+
+#: src/fr-window.c:5087 src/ui/file-selector.ui:175
+msgctxt "File"
 msgid "Name"
 msgstr "Ad"
 
-#: ../src/window.c:3235
-#, c-format
-msgid "Open '%s'"
-msgstr "'%s' Ünvanını Aç"
+#: src/fr-window.c:5840
+msgctxt "Action"
+msgid "_Extract"
+msgstr "_Çıxar"
 
-#: ../src/window.c:3576
+#: src/fr-window.c:5844
+msgctxt "Action"
+msgid "Add Files"
+msgstr "Fayllar əlavə et"
+
+#: src/fr-window.c:5868
+msgid "Find files by name"
+msgstr "Faylları ada görə tap"
+
+#: src/fr-window.c:5884
 msgid "Go to the previous visited location"
 msgstr "Ziyarət edilən əvvəlki mövqeyə get"
 
-#: ../src/window.c:3584
+#: src/fr-window.c:5889
 msgid "Go to the next visited location"
 msgstr "Ziyarət edilən növbəti mövqeyə get"
 
-#: ../src/window.c:3592
-msgid "Go up one level"
-msgstr "Bir səviyyə üstə get"
-
-#: ../src/window.c:3600
+#: src/fr-window.c:5899
 msgid "Go to the home location"
 msgstr "Ev mövqeyinə get"
 
-#: ../src/window.c:3705
-#, fuzzy
-msgid "Open a recently used archive"
-msgstr "Hazırk arxivi yenidən adlandır"
+#. Translators: after the colon there is a folder name.
+#: src/fr-window.c:5908 src/ui/file-selector.ui:83 src/ui/new-archive-dialog.ui:93
+msgid "_Location:"
+msgstr "_Yer:"
 
-#: ../src/window.c:4204
+#: src/fr-window.c:6260 src/ui/menus.ui:7 src/ui/menus.ui:52 src/ui/menus.ui:88
+msgctxt "Action"
+msgid "Open"
+msgstr "Aç"
+
+#: src/fr-window.c:6739
 #, c-format
-msgid "Could not open \"%s\""
-msgstr "\"%s\" açıla bilmədi"
+msgid "Replace file “%s”?"
+msgstr "“%s” faylı əvəz edilsin?"
 
-#: ../src/window.c:4262
+#: src/fr-window.c:6742
 #, c-format
-msgid "Could not save the archive \"%s\""
-msgstr "\"%s\" arxivi qeyd edilə bilmədi"
+msgid "Another file with the same name already exists in “%s”."
+msgstr "“%s” daxilində eyni adlı başqa fayl artıq mövcuddur."
 
-#: ../src/window.c:5179
-msgid "The new name is void."
-msgstr "Yeni ad boşdur."
+#: src/fr-window.c:6748
+msgid "Replace _All"
+msgstr "_Hamısını əvəz et"
 
-#: ../src/window.c:5183
-msgid "The new name is equal to the old one."
-msgstr "Yeni ad köhnəsi ilə eynidir."
+#: src/fr-window.c:6749
+msgid "Replace _Nothing"
+msgstr "_Heç birini əvəz etmə"
 
-#: ../src/window.c:5244
+#: src/fr-window.c:6750
+msgid "_Skip"
+msgstr "_Ötür"
+
+#: src/fr-window.c:7655 src/fr-window.c:8017
+#, c-format
+msgid "Could not save the archive “%s”"
+msgstr "“%s” arxivini saxlamaq mümkün olmadı"
+
+#: src/fr-window.c:7783
+msgid "Save"
+msgstr "Saxla"
+
+#: src/fr-window.c:8111
+msgid "Last Output"
+msgstr "Son çıxış"
+
+#. Translators: the name references to a filename.  This message can appear when renaming a file.
+#: src/fr-window.c:8335
+msgid "New name is void, please type a name."
+msgstr "Yeni ad boşdur, ad yazın."
+
+#. Translators: the %s references to a filename.  This message can appear when renaming a file.
+#: src/fr-window.c:8345
+#, c-format
+msgid "Name “%s” is not valid because it contains at least one of the following characters: %s, please type other name."
+msgstr "“%s” adı etibarlı deyil, çünki bu simvollardan ən azı birini ehtiva edir: %s, başqa ad yazın."
+
+#: src/fr-window.c:8380
 #, c-format
 msgid ""
-"A folder named \"%s\" already exists.\n"
+"A folder named “%s” already exists.\n"
 "\n"
 "%s"
 msgstr ""
+"“%s” adlı qovluq artıq mövcuddur.\n"
+"\n"
+"%s"
 
-#: ../src/window.c:5246
+#: src/fr-window.c:8380 src/fr-window.c:8382
+msgid "Please use a different name."
+msgstr "Başqa ad istifadə edin."
+
+#: src/fr-window.c:8382
 #, c-format
 msgid ""
-"A file named \"%s\" already exists.\n"
+"A file named “%s” already exists.\n"
 "\n"
 "%s"
 msgstr ""
+"“%s” adlı fayl artıq mövcuddur.\n"
+"\n"
+"%s"
 
-#: ../src/window.c:5284
+#: src/fr-window.c:8452
 msgid "Rename"
-msgstr "Yenidən Adlandır"
+msgstr "Adını dəyiş"
 
-#: ../src/window.c:5285
-msgid "New folder name"
-msgstr "Yeni qovluq adı"
+#: src/fr-window.c:8453
+msgid "_New folder name:"
+msgstr "_Yeni qovluğun adı:"
 
-#: ../src/window.c:5285
-msgid "New file name"
-msgstr "Yeni fayl adı"
+#: src/fr-window.c:8453
+msgid "_New file name:"
+msgstr "_Yeni faylın adı:"
 
-#: ../src/window.c:5289
+#: src/fr-window.c:8457
 msgid "_Rename"
-msgstr "Yeni_dən Adlandır"
+msgstr "_Adını dəyiş"
 
-#: ../src/window.c:5305 ../src/window.c:5334
+#: src/fr-window.c:8474 src/fr-window.c:8492
 msgid "Could not rename the folder"
-msgstr "Qovluq yenidən adlandırıla bilmədi"
+msgstr "Qovluğun adını dəyişmək mümkün olmadı"
 
-#: ../src/window.c:5305 ../src/window.c:5334
+#: src/fr-window.c:8474 src/fr-window.c:8492
 msgid "Could not rename the file"
-msgstr "Fayl yenidən adlandırıla bilmədi"
+msgstr "Faylın adını dəyişmək mümkün olmadı"
 
-#: ../src/window.c:5408
+#. Translators: %s are archive filenames
+#: src/fr-window.c:8940
+#, c-format
+msgid "Moving the files from “%s” to “%s”"
+msgstr "Fayllar “%s” yerindən “%s” yerinə köçürülür"
+
+#. Translators: %s are archive filenames
+#: src/fr-window.c:8943
+#, c-format
+msgid "Copying the files from “%s” to “%s”"
+msgstr "Fayllar “%s” yerindən “%s” yerinə kopyalanır"
+
+#: src/fr-window.c:8995
 msgid "Paste Selection"
-msgstr "Seçkini Yapışdır"
+msgstr "Seçimi yapışdır"
 
-#: ../src/window.c:5413
+#: src/fr-window.c:8996
+msgid "_Destination folder:"
+msgstr "_Təyinat qovluğu:"
+
+#: src/fr-window.c:9000 src/ui/app-menubar.ui:61
 msgid "_Paste"
-msgstr "_Yapışdır"
+msgstr "Y_apışdır"
 
-#: ../src/window.c:5942
-msgid "Add files to an archive"
-msgstr "Faylları arxivə əlavə et"
+#: src/gtk-utils.c:208
+msgid "C_ommand Line Output:"
+msgstr "_Əmr sətrinin çıxışı:"
 
-#: ../src/window.c:5975
-msgid "Extract archive"
-msgstr "Arxivi aç"
+#: src/gtk-utils.c:369
+msgid "Could not display help"
+msgstr "Yardım göstərilə bilmədi"
+
+#: src/gtk-utils.c:432
+msgid "Change password visibility"
+msgstr "Şifrənin görünməsini dəyiş"
+
+#: src/gtk-utils.h:29
+msgid "_Add"
+msgstr "_Əlavə et"
+
+#: src/gtk-utils.h:30
+msgid "_Cancel"
+msgstr "İ_mtina et"
+
+#: src/gtk-utils.h:31 src/ui/app-menubar.ui:41
+msgid "_Close"
+msgstr "_Bağla"
+
+#: src/gtk-utils.h:32
+msgid "C_reate"
+msgstr "_Yarat"
+
+#: src/gtk-utils.h:33
+msgid "_Extract"
+msgstr "_Çıxar"
+
+#: src/gtk-utils.h:34
+msgid "_Open"
+msgstr "_Aç"
+
+#: src/gtk-utils.h:35
+msgid "_Save"
+msgstr "_Saxla"
+
+#: src/ui/add-dialog-options.ui:7
+msgid "Load Options"
+msgstr "Seçimləri yüklə"
+
+#: src/ui/add-dialog-options.ui:11
+msgid "Save Options"
+msgstr "Seçimləri saxla"
+
+#: src/ui/add-dialog-options.ui:15
+msgid "Reset Options"
+msgstr "Seçimləri sıfırla"
+
+#: src/ui/add-dialog-options.ui:35
+msgid "Add"
+msgstr "Əlavə Et"
+
+#: src/ui/add-dialog-options.ui:58
+msgid "Include _files:"
+msgstr "_Faylları daxil et:"
+
+#: src/ui/add-dialog-options.ui:74
+msgid "E_xclude files:"
+msgstr "Faylları _istisna et:"
+
+#: src/ui/add-dialog-options.ui:90
+msgid "_Exclude folders:"
+msgstr "_Qovluqları istisna et:"
+
+#: src/ui/add-dialog-options.ui:105 src/ui/add-dialog-options.ui:120 src/ui/add-dialog-options.ui:134 src/ui/extract-dialog-options.ui:104
+msgid "example: *.o; *.bak"
+msgstr "nümunə: *.o; *.bak"
+
+#: src/ui/add-dialog-options.ui:169 src/ui/extract-dialog-options.ui:144
+msgid "Actions"
+msgstr "Gedişatlar"
+
+#: src/ui/add-dialog-options.ui:189
+msgid "Add only if _newer"
+msgstr "Yalnız daha _yenidirsə, əlavə et"
+
+#: src/ui/add-dialog-options.ui:206
+msgid "_Follow symbolic links"
+msgstr "_Simvolik keçidləri izlə"
+
+#: src/ui/app-menubar.ui:4
+msgid "_File"
+msgstr "_Fayl"
+
+#: src/ui/app-menubar.ui:8 src/ui/gears-menu.ui:8
+msgid "_New Archive…"
+msgstr "_Yeni arxiv…"
+
+#: src/ui/app-menubar.ui:13 src/ui/gears-menu.ui:13
+msgid "_Open…"
+msgstr "_Aç…"
+
+#: src/ui/app-menubar.ui:18
+msgid "_Extract Files…"
+msgstr "Faylları _çıxar…"
+
+#: src/ui/app-menubar.ui:25
+msgid "Save _As…"
+msgstr "_Fərqli saxla…"
+
+#: src/ui/app-menubar.ui:30 src/ui/gears-menu.ui:27
+msgid "_Test Integrity"
+msgstr "_Bütövlüyünü yoxla"
+
+#: src/ui/app-menubar.ui:34
+msgid "Properties"
+msgstr "Xüsusiyyətlər"
+
+#: src/ui/app-menubar.ui:47
+msgid "_Edit"
+msgstr "_Redaktə et"
+
+#: src/ui/app-menubar.ui:51
+msgid "Cu_t"
+msgstr "_Kəs"
+
+#: src/ui/app-menubar.ui:56
+msgid "_Copy"
+msgstr "_Kopyala"
+
+#: src/ui/app-menubar.ui:68
+msgid "_Add Files…"
+msgstr "Fayl _əlavə et…"
+
+#: src/ui/app-menubar.ui:72 src/ui/menus.ui:40 src/ui/menus.ui:76 src/ui/menus.ui:112
+msgid "_Rename…"
+msgstr "_Adını dəyiş…"
+
+#: src/ui/app-menubar.ui:77
+msgid "_Delete Files…"
+msgstr "Faylları _sil…"
+
+#: src/ui/app-menubar.ui:84 src/ui/file-selector.ui:7
+msgid "_Select All"
+msgstr "_Hamısını seç"
+
+#: src/ui/app-menubar.ui:89
+msgid "D_eselect All"
+msgstr "Hamısının seçimini _ləğv et"
+
+#: src/ui/app-menubar.ui:94
+msgid "_Find"
+msgstr "_Tap"
+
+#: src/ui/app-menubar.ui:101
+msgid "Set Pass_word…"
+msgstr "_Şifrə təyin et…"
+
+#: src/ui/app-menubar.ui:106
+msgid "_View"
+msgstr "_Görünüş"
+
+#: src/ui/app-menubar.ui:110
+msgid "Sidebar"
+msgstr "Yan panel"
+
+#: src/ui/app-menubar.ui:116 src/ui/gears-menu.ui:38
+msgid "View All _Files"
+msgstr "Bütün _fayllara bax"
+
+#: src/ui/app-menubar.ui:122 src/ui/gears-menu.ui:43
+msgid "View as a F_older"
+msgstr "_Qovluq kimi bax"
+
+#: src/ui/app-menubar.ui:130 src/ui/gears-menu.ui:59
+msgid "_Help"
+msgstr "_Kömək"
+
+#: src/ui/app-menubar.ui:133
+msgid "Contents"
+msgstr "Məzmun"
+
+#: src/ui/app-menubar.ui:138
+msgid "Keyboard Shortcuts"
+msgstr "Klaviatura qısayolları"
+
+#: src/ui/app-menubar.ui:143
+msgid "_About"
+msgstr "_Haqqında"
+
+#: src/ui/ask-password.ui:53 src/ui/new-archive-dialog.ui:156
+msgid "_Password:"
+msgstr "_Şifrə:"
+
+#: src/ui/delete.ui:13 src/ui/extract-dialog-options.ui:41
+msgid "_All files"
+msgstr "_Bütün fayllar"
+
+#: src/ui/delete.ui:31 src/ui/extract-dialog-options.ui:59
+msgid "_Selected files"
+msgstr "_Seçilmiş fayllar"
+
+#: src/ui/delete.ui:54 src/ui/extract-dialog-options.ui:83
+msgid "_Files:"
+msgstr "_Fayllar:"
+
+#: src/ui/delete.ui:74
+msgid "example: *.txt; *.doc"
+msgstr "nümunə: *.txt; *.doc"
+
+#: src/ui/extract-dialog-options.ui:20
+msgctxt "Action"
+msgid "Extract"
+msgstr "Çıxar"
+
+#: src/ui/extract-dialog-options.ui:165
+msgid "_Keep directory structure"
+msgstr "_Kataloq strukturunu saxla"
+
+#: src/ui/extract-dialog-options.ui:182
+msgid "Do not _overwrite newer files"
+msgstr "Daha yeni faylların üzərinə _yazma"
+
+#: src/ui/file-selector.ui:11
+msgid "Dese_lect All"
+msgstr "Seçimi _ləğv et"
+
+#: src/ui/file-selector.ui:17
+msgid "Show Hidden Files"
+msgstr "Gizli faylları göstər"
+
+#: src/ui/file-selector.ui:112 src/ui/file-selector.ui:113
+msgid "Go up one level"
+msgstr "Bir səviyyə üstə get"
+
+#: src/ui/gears-menu.ui:19
+msgid "_Save As…"
+msgstr "_Fərqli saxla…"
+
+#: src/ui/gears-menu.ui:23
+msgid "Pass_word…"
+msgstr "_Şifrə…"
+
+#: src/ui/gears-menu.ui:31
+msgid "_Properties"
+msgstr "_Xüsusiyyətlər"
+
+#: src/ui/gears-menu.ui:49
+msgid "Side_bar"
+msgstr "Yan _panel"
+
+#: src/ui/gears-menu.ui:55
+msgid "_Keyboard Shortcuts"
+msgstr "_Klaviatura qısayolları"
+
+#: src/ui/gears-menu.ui:64
+msgid "_About Archive Manager"
+msgstr "Arxiv meneceri _haqqında"
+
+#: src/ui/help-overlay.ui:13
+msgctxt "shortcut window"
+msgid "General"
+msgstr "Ümumi"
+
+#: src/ui/help-overlay.ui:18
+msgctxt "shortcut window"
+msgid "Show help"
+msgstr "Köməyi göstər"
+
+#: src/ui/help-overlay.ui:24
+msgctxt "shortcut window"
+msgid "Keyboard shortcuts"
+msgstr "Klaviatura qısayolları"
+
+#: src/ui/help-overlay.ui:31
+msgctxt "shortcut window"
+msgid "Close window"
+msgstr "Pəncərəni bağla"
+
+#: src/ui/help-overlay.ui:38
+msgctxt "shortcut window"
+msgid "Quit"
+msgstr "Çıx"
+
+#: src/ui/help-overlay.ui:47
+msgctxt "shortcut window"
+msgid "Archive"
+msgstr "Arxiv"
+
+#: src/ui/help-overlay.ui:52
+msgctxt "shortcut window"
+msgid "Create new archive"
+msgstr "Yeni arxiv yarat"
+
+#: src/ui/help-overlay.ui:59
+msgctxt "shortcut window"
+msgid "Open an archive"
+msgstr "Arxiv aç"
+
+#: src/ui/help-overlay.ui:66
+msgctxt "shortcut window"
+msgid "Extract an archive"
+msgstr "Arxivi çıxar"
+
+#: src/ui/help-overlay.ui:73
+msgctxt "shortcut window"
+msgid "Save with another name"
+msgstr "Başqa adla saxla"
+
+#: src/ui/help-overlay.ui:80
+msgctxt "shortcut window"
+msgid "View archive properties"
+msgstr "Arxivin xüsusiyyətlərinə bax"
+
+#: src/ui/help-overlay.ui:87
+msgctxt "shortcut window"
+msgid "Rename file or folder in an archive"
+msgstr "Arxivdə faylın və ya qovluğun adını dəyiş"
+
+#: src/ui/help-overlay.ui:95
+msgctxt "shortcut window"
+msgid "View"
+msgstr "Görünüş"
+
+#: src/ui/help-overlay.ui:100
+msgctxt "shortcut window"
+msgid "Display the tree view of the folders in the side pane"
+msgstr "Yan paneldə qovluqların ağac görünüşünü göstər"
+
+#: src/ui/help-overlay.ui:107
+msgctxt "shortcut window"
+msgid "View the content of an archive as a list of files"
+msgstr "Arxivin məzmununa fayl siyahısı kimi bax"
+
+#: src/ui/help-overlay.ui:114
+msgctxt "shortcut window"
+msgid "View the content of an archive as a folder structure"
+msgstr "Arxivin məzmununa qovluq strukturu kimi bax"
+
+#: src/ui/help-overlay.ui:121
+msgctxt "shortcut window"
+msgid "Refresh"
+msgstr "Yenilə"
+
+#: src/ui/help-overlay.ui:129
+msgctxt "shortcut window"
+msgid "Common"
+msgstr "Ümumi"
+
+#: src/ui/help-overlay.ui:134
+msgctxt "shortcut window"
+msgid "Find"
+msgstr "Tap"
+
+#: src/ui/help-overlay.ui:141
+msgctxt "shortcut window"
+msgid "Select all"
+msgstr "Hamısını seç"
+
+#: src/ui/help-overlay.ui:148
+msgctxt "shortcut window"
+msgid "Deselect all"
+msgstr "Hamısının seçimini ləğv et"
+
+#: src/ui/help-overlay.ui:155
+msgctxt "shortcut window"
+msgid "Delete files or folders from an archive"
+msgstr "Arxivdən fayl və ya qovluqları sil"
+
+#: src/ui/help-overlay.ui:162
+msgctxt "shortcut window"
+msgid "Stop the operation"
+msgstr "Əməliyyatı dayandır"
+
+#: src/ui/menus.ui:11
+msgid "_Open With…"
+msgstr "_Bununla aç…"
+
+#: src/ui/menus.ui:15
+msgid "Open _Item Location"
+msgstr "_Elementin yerini aç"
+
+#: src/ui/menus.ui:22 src/ui/menus.ui:58 src/ui/menus.ui:94
+msgid "_Extract…"
+msgstr "_Çıxar…"
+
+#: src/ui/menus.ui:28 src/ui/menus.ui:64 src/ui/menus.ui:100
+msgid "Cut"
+msgstr "Kəs"
+
+#: src/ui/menus.ui:32 src/ui/menus.ui:68 src/ui/menus.ui:104
+msgid "Copy"
+msgstr "Kopyala"
+
+#: src/ui/menus.ui:36 src/ui/menus.ui:72 src/ui/menus.ui:108
+msgid "Paste"
+msgstr "Yapışdır"
+
+#: src/ui/menus.ui:44 src/ui/menus.ui:80 src/ui/menus.ui:116
+msgid "Delete"
+msgstr "Sil"
+
+#: src/ui/new-archive-dialog.ui:27
+msgid "_Filename:"
+msgstr "_Fayl adı:"
+
+#: src/ui/new-archive-dialog.ui:110
+msgid "Location"
+msgstr "Yer"
+
+#: src/ui/new-archive-dialog.ui:190
+msgid "_Encrypt the file list too"
+msgstr "Fayl siyahısını da _şifrələ"
+
+#. this is part of a sentence, for example "split into volumes of 10.0 MB", where MB stands for megabyte.
+#: src/ui/new-archive-dialog.ui:212
+msgid "Split into _volumes of"
+msgstr "Bu ölçülü _hissələrə böl"
+
+#: src/ui/new-archive-dialog.ui:233
+msgid "10,0"
+msgstr "10,0"
+
+#. MB means megabytes
+#: src/ui/new-archive-dialog.ui:250
+msgid "MB"
+msgstr "MB"
+
+#: src/ui/new-archive-dialog.ui:271
+msgid "_Other Options"
+msgstr "_Digər seçimlər"
+
+#: src/ui/password.ui:51
+msgid "_Encrypt the file list"
+msgstr "Fayl siyahısını _şifrələ"
+
+#: src/ui/properties.ui:15
+msgctxt "File"
+msgid "Name:"
+msgstr "Ad:"
+
+#. after the colon there is a folder name.
+#: src/ui/properties.ui:45
+msgid "Location:"
+msgstr "Mövqe:"
+
+#. after the colon there is a file type.
+#: src/ui/properties.ui:74
+msgid "Type:"
+msgstr "Növ:"
+
+#: src/ui/properties.ui:103
+msgid "Last modified:"
+msgstr "Son dəyişdirilmə:"
+
+#: src/ui/properties.ui:131
+msgid "Archive size:"
+msgstr "Arxiv böyüklüyü:"
+
+#: src/ui/properties.ui:159
+msgid "Content size:"
+msgstr "Məzmun böyüklüyü:"
+
+#: src/ui/properties.ui:186
+msgid "Compression ratio:"
+msgstr "Sıxışdırma səviyyəsi:"
+
+#: src/ui/properties.ui:213
+msgid "Number of files:"
+msgstr "Fayl ədədi:"
+
+#: src/ui/update.ui:48
+msgid "S_elect the files you want to update:"
+msgstr "Yeniləmək istədiyiniz faylları _seçin:"
